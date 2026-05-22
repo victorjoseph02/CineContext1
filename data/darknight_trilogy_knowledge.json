@@ -1,0 +1,359 @@
+{
+    "knowledge_id": "darknight_trilogy",
+    "type": "franchise_knowledge",
+    "covers": [
+        "Batman Begins (2005)",
+        "The Dark Knight (2008)",
+        "The Dark Knight Rises (2012)"
+    ],
+    "director": "Christopher Nolan",
+    "co_writer": "Jonathan Nolan",
+    "cinematographer": "Wally Pfister",
+    "composer": "Hans Zimmer",
+    "production_notes": {
+        "filming_locations": "Primarily Chicago standing in for Gotham City. Hong Kong used for Hong Kong sequences. Pittsburgh used extensively for The Dark Knight Rises.",
+        "practical_effects": "Nolan deliberately avoided CGI wherever possible. Real vehicles were destroyed, real buildings exploded, real stunts performed. The 18-wheeler flip in The Dark Knight was done with a single hydraulic piston in one take using five IMAX cameras on Wacker Drive, Chicago.",
+        "imax": "The Dark Knight was the first mainstream feature to partially use IMAX 70mm cameras — 28 minutes of the film shot in IMAX including the bank heist, hospital explosion, and SWAT convoy scenes.",
+        "tone_inspiration": "Nolan modelled the trilogy closer to Michael Mann's Heat than previous Batman films — a grounded crime epic rather than a superhero fantasy.",
+        "self_contained": "The trilogy was always intended to be self-contained. Nolan had no interest in launching a wider cinematic universe. The ending of The Dark Knight Rises is thematic, not a setup for sequels."
+    },
+    "trilogy_arc": {
+        "film_1_batman_begins": "The origin. Bruce Wayne becomes Batman. Fear is the central theme. Ra's al Ghul and the League of Shadows are the threat. Gotham is saved but the escalation begins.",
+        "film_2_the_dark_knight": "The test. Batman's existence has escalated crime into something far worse. The Joker proves that anyone can be broken. Harvey Dent falls. Batman takes the blame to preserve Gotham's hope.",
+        "film_3_the_dark_knight_rises": "The conclusion. Bruce pays the full physical and emotional cost of being Batman. Gotham is saved. The symbol is passed on. Batman is proven to be bigger than any one man.",
+        "central_thesis": "Batman is not a man — he is a symbol. A man can be corrupted, arrested, or killed. A symbol endures. The trilogy begins with Bruce Wayne becoming the symbol, tests whether the symbol can survive, and ends by proving it outlasts Bruce Wayne himself."
+    },
+    "film_summaries": {
+        "batman_begins": {
+            "plot": "Bruce Wayne, son of murdered Gotham philanthropists Thomas and Martha Wayne, trains with the League of Shadows in the Himalayas under Henri Ducard — who is revealed to be Ra's al Ghul himself. Bruce refuses to execute a prisoner as his final test, burns the mountain monastery, and returns to Gotham. With equipment built through Wayne Enterprises' Applied Sciences division he becomes Batman. Ra's al Ghul's plan — vaporise Scarecrow's fear toxin through Gotham's water supply using a stolen Wayne Enterprises microwave emitter, delivered via Thomas Wayne's own monorail to Wayne Tower — is defeated. Batman stops the train. Gordon destroys the elevated track. Ra's al Ghul dies in the crash.",
+            "key_events": [
+                "Bruce falls into the well as a child — foundational bat fear established",
+                "Thomas and Martha Wayne murdered by Joe Chill in Crime Alley",
+                "Bruce trains with the League of Shadows — meets Henri Ducard / Ra's al Ghul",
+                "Bruce refuses to kill — burns the monastery, saves Ducard's life",
+                "Returns to Gotham — builds Batman identity with Lucius Fox",
+                "Scarecrow / Jonathan Crane using fear toxin on Arkham patients and the Narrows",
+                "Ra's al Ghul revealed — his plan to destroy Gotham enacted",
+                "Batman defeats Ra's on the Wayne monorail — Gordon destroys the track",
+                "Gordon shows Batman a Joker playing card — escalation foreshadowed"
+            ],
+            "ending_note": "The final image — Batman standing on a rooftop, Gordon presenting the Joker card — establishes that Batman's existence has created something worse than what came before."
+        },
+        "the_dark_knight": {
+            "plot": "The Joker robs a mob bank and approaches Gotham's organised crime with an offer — half of everything they have to kill Batman. His actual goal is chaos and proof that anyone can be broken. Batman, Gordon, and Harvey Dent form an alliance — arresting Lau the mob accountant in Hong Kong, using his testimony to prosecute all of organised crime. The Joker escalates — killing public officials, blowing up a police convoy, destroying Gotham General Hospital. He captures both Harvey Dent and Rachel Dawes and gives Batman their locations deliberately swapped. Rachel dies. Harvey is catastrophically disfigured and becomes Two-Face. The Joker is captured but wins — Two-Face kills several people before Batman stops him. Batman takes the blame for Harvey's murders to preserve Gotham's hope. The lie becomes the foundation of the Dent Act.",
+            "key_events": [
+                "Joker robs mob bank — clown masks, accomplices kill each other, Joker escapes in school bus",
+                "Batman extracts Lau from Hong Kong — glides from skyscraper using memory cloth cape",
+                "Harvey Dent publicly claims to be Batman — used as bait for the Joker",
+                "Joker kills Judge Surillo, Commissioner Loeb, and attempts to kill the Mayor",
+                "Joker captured after failed assassination attempt — interrogation scene",
+                "Joker escapes GCPD — Rachel and Harvey captured and placed in separate locations",
+                "Batman goes to wrong address — Rachel dies, Harvey survives catastrophically disfigured",
+                "Joker blows up Gotham General Hospital — Harvey walks out as Two-Face",
+                "Ferry experiment — two boats, neither detonates, Joker's thesis partially fails",
+                "Batman uses city-wide sonar surveillance to locate the Joker",
+                "Joker captured — dangles from building, refuses to die as Batman intended",
+                "Two-Face kidnaps Gordon's family — Batman kills Two-Face to save Gordon's son",
+                "Batman takes the blame for Harvey's murders — Gordon destroys the Bat-Signal",
+                "The Dent Act passed — eight years of peace built on a lie"
+            ]
+        },
+        "the_dark_knight_rises": {
+            "plot": "Eight years after The Dark Knight. Bruce Wayne is a recluse. Gotham is peaceful under the Dent Act. Bane — a masked mercenary and former League of Shadows member — arrives in Gotham with Talia al Ghul disguised as board member Miranda Tate. They plan to convert Bruce's clean energy fusion reactor into a nuclear bomb. Bane defeats Batman and breaks his back, throws him into The Pit. Bruce escapes, returns to Gotham, defeats Bane. Talia is revealed as the real mastermind. Batman flies the bomb out over the bay. The autopilot — fixed by Bruce months earlier — allows him to survive. Alfred sees him alive in Florence. John Blake finds the Batcave.",
+            "key_events": [
+                "Bruce Wayne a recluse — walking stick, long hair, has not been Batman in eight years",
+                "Selina Kyle steals Bruce's fingerprints from Wayne Manor",
+                "Bane attacks the Gotham Stock Exchange using Bruce's fingerprints to destroy his assets",
+                "Bane and Batman fight in the sewer — Bane wins comprehensively, breaks Bruce's back",
+                "Bruce thrown into The Pit — the same prison where Bane and Talia were born",
+                "Bane exposes the truth about Harvey Dent — Dent Act prisoners released",
+                "Gordon and a small police resistance hold on underground",
+                "Bruce escapes The Pit by making the climb without a rope",
+                "Batman returns to Gotham — bridges destroyed, city under Bane's occupation",
+                "Police and Batman fight Bane's forces on the streets",
+                "Miranda Tate revealed as Talia al Ghul — stabs Bruce",
+                "Batman damages Bane's mask — Bane incapacitated by pain",
+                "Selina Kyle kills Bane with the Batpod cannon",
+                "Talia dies — bomb on truck, timed to detonate",
+                "Batman flies bomb out over the bay in the Bat — appears to die",
+                "Autopilot had been fixed — Bruce survives, found by Alfred in Florence",
+                "John Blake finds the Batcave — coordinates left by Bruce",
+                "Alfred sees Bruce alive in the café — his recurring dream fulfilled"
+            ]
+        }
+    },
+    "characters": {
+        "bruce_wayne_batman": {
+            "played_by": "Christian Bale",
+            "background": "Son of Thomas and Martha Wayne — Gotham's most prominent philanthropic family. Witnessed their murder outside a theatre in Crime Alley by mugger Joe Chill when he was a child. Spent years training worldwide — martial arts, criminology, escapology, forensics, chemistry — before returning to Gotham as Batman.",
+            "motivation": "A war on crime that began as personal grief became a genuine mission to give Gotham hope. He chose the bat as his symbol to convert his childhood fear into a weapon — he becomes what he feared so that what he feared becomes what criminals fear.",
+            "the_mask_philosophy": "Bruce Wayne the playboy billionaire is the performance. Batman is the truth. The parties, the women, the frivolity are deliberately constructed to make people look away. Alfred is the only person allowed to call him Bruce without it being theatre. Rachel Dawes said it directly — his Batman face is his real face.",
+            "the_one_rule": "Batman does not kill. This is his absolute and defining constraint. It is simultaneously his greatest strength and his greatest philosophical vulnerability — the Joker weaponises it against him in The Dark Knight.",
+            "physical_capability": "World-class in multiple martial arts. Trained further by Ra's al Ghul and the League of Shadows. Uses the Keysi Fighting Method on screen — a close-quarters style using elbows, forearms, and the body as weapons. Peak human physicality — not superhuman.",
+            "arc_across_trilogy": "Batman Begins — becomes Batman out of fear and grief. The Dark Knight — tested to the limit and wins by losing, saves Gotham by sacrificing his reputation. The Dark Knight Rises — pays the full cost, then lets go of Batman so the symbol can live beyond him."
+        },
+        "alfred_pennyworth": {
+            "played_by": "Michael Caine",
+            "role": "Bruce's butler, surrogate father, and emotional anchor of the trilogy. Has served the Wayne family his entire life. Raised Bruce from the night of the murders.",
+            "function": "The one person who tells Bruce the truth when no one else will. Also the one person Bruce consistently fails to listen to until it is almost too late.",
+            "key_actions": {
+                "burns_rachels_letter": "Burns Rachel's letter — in which she tells Bruce she has chosen Harvey Dent — to protect him from the truth. Confesses this at the end of The Dark Knight Rises. Bruce is devastated.",
+                "leaves_in_film_3": "Leaves Wayne Manor because he cannot watch Bruce deliberately choose to die. His recurring dream — seeing Bruce sitting in a café in Florence, at peace, having let go — comes true in the final scene of the trilogy."
+            }
+        },
+        "lucius_fox": {
+            "played_by": "Morgan Freeman",
+            "role": "Head of Wayne Enterprises Applied Sciences division. Provides all of Batman's equipment. Maintains complete plausible deniability.",
+            "equipment_provided": "The Tumbler, the Batsuit, the Batpod, the memory cloth cape, sonar surveillance system, the Bat aerial vehicle, EMP gun, various gadgets.",
+            "ethical_limit": "In The Dark Knight — operates the city-wide sonar system to find the Joker on the condition it self-destructs after one use. He builds in the self-destruct himself. Finds it ethically monstrous but accepts it once only.",
+            "comics_note": "Exists in the comics. One of Bruce's oldest allies. One of the few who genuinely understands what Applied Sciences is really doing."
+        },
+        "james_gordon": {
+            "played_by": "Gary Oldman",
+            "role": "Commissioner of the GCPD. The only honest cop Bruce trusted from the beginning. The institutional partner to Batman's vigilante approach.",
+            "arc": "Starts as a lieutenant — the only uncorrupted cop in a deeply corrupt department. Promoted as Batman cleans up the force. Ends as Commissioner carrying the lie about Harvey Dent for eight years.",
+            "the_lie": "Agreed to cover up Harvey Dent's murders — letting Batman take the blame — because Gotham needed Harvey's legacy intact for the Dent Act to hold. Spends eight years knowing what he did. Nearly reads the truth in his Harvey Dent Day speech at the start of The Dark Knight Rises but pulls back.",
+            "comics_note": "Gordon in the comics almost certainly knows Batman is Bruce Wayne but maintains deliberate plausible deniability. A cop's partnership with a vigilante that both pretend is something else."
+        },
+        "rachel_dawes": {
+            "played_by": "Katie Holmes (Batman Begins), Maggie Gyllenhaal (The Dark Knight)",
+            "role": "Bruce's childhood friend. Gotham District Attorney's office. Bruce's emotional reason to eventually stop being Batman.",
+            "comics_note": "Does not exist in the comics — an original character created for the Nolan trilogy.",
+            "death": "Killed in The Dark Knight when Joker gives Batman her address deliberately swapped with Harvey's. Batman goes to Harvey's location. Police go to Rachel's — arrive too late. She dies in the explosion. Harvey survives, catastrophically disfigured.",
+            "significance": "Her death is the Joker's true victory — it breaks Harvey Dent and creates Two-Face. It also destroys Bruce's hope that he could ever stop being Batman and live a normal life."
+        },
+        "harvey_dent_two_face": {
+            "played_by": "Aaron Eckhart",
+            "role": "Gotham's District Attorney. Called Gotham's white knight — the legitimate, daylight face of justice that Batman could never be.",
+            "knows_bruce_is_batman": "Harvey deduces or knows that Bruce Wayne is Batman but never exposes him. Briefly publicly claims to be Batman to draw out the Joker.",
+            "fall": "Loses Rachel. Half his face is catastrophically burned surviving the explosion. His psychological break turns him into Two-Face — surrendering all moral judgment to a coin flip, the only thing he considers truly fair.",
+            "the_coin": "Harvey's lucky coin — double-headed, no chance of losing. After his fall one side is scarred. He now uses it to decide who lives and who dies. The coin is the symbol of the corruption of his entire worldview.",
+            "death": "Batman tackles him off a building to save Gordon's son. Gordon and Batman cover up his murders.",
+            "legacy": "The Dent Act — draconian anti-organised crime legislation — keeps Gotham peaceful for eight years. Built entirely on a lie about Harvey's clean record. When Bane exposes the truth in The Dark Knight Rises the entire legal foundation collapses.",
+            "two_face_in_comics": "Harvey Dent was Gotham's DA before becoming Two-Face in the comics as well. His duality — compassionate and savage — was always latent. The Joker simply found the key. In the comics Two-Face uses a double-headed coin with one side scarred for all decisions. He is both genuinely sympathetic and genuinely dangerous."
+        },
+        "the_joker": {
+            "played_by": "Heath Ledger",
+            "awards": "Posthumous Academy Award for Best Supporting Actor 2009. Ledger died January 22 2008 — six months before The Dark Knight's release — from accidental overdose of prescription drugs. His performance was complete. Nolan did not modify the Joker's narrative after his death.",
+            "origin_in_film": "Deliberately undefined. He tells two different stories about his scars to two different people. No backstory that can be verified. Intentional — Nolan wanted a villain who exists entirely in the present tense with no psychological handle to grab.",
+            "philosophy": "An agent of chaos and entropy. His goal is not money or power but proof — that societal order is a thin veneer, that moral codes break under pressure, that anyone can become a monster given one bad day. He considers himself and Batman perfect mirror images.",
+            "relationship_with_batman": "Codependent. He tells Batman he does not want to kill him — without Batman he has no purpose. In the comics this relationship is even more explicit — the Joker has had opportunities to kill Batman and declined repeatedly. Batman the same.",
+            "the_interrogation_strategy": "He lets himself be captured deliberately. The interrogation room is a performance he is running. Every act of violence Batman commits proves the Joker's point. He gives Batman the addresses swapped — Rachel dies, Harvey breaks. The Joker wins the interrogation completely.",
+            "the_ferry_experiment": "Two boats — one civilians, one prisoners — each with the other's detonator. Neither detonates. Both sides choose not to kill the other. The Joker is genuinely surprised. His philosophy fails here — the one moment in the film it does.",
+            "the_scars": "Two different stories given to two different people. The real origin is never revealed. This is deliberate — the Joker is a creature without a fixed past.",
+            "design_notes": "Makeup deliberately smeared and imprecise — applied to look like war paint done by someone who does not care about neatness. Green dye visible at roots. Purple coat and green waistcoat are the comics colour palette translated into something worn and lived-in rather than theatrical.",
+            "comics_killing_joke": "The Killing Joke (Alan Moore 1988) — the most famous possible origin. Failed comedian, one catastrophically bad day, chemical vat. The Joker himself says at the end his memory is unreliable — he prefers his past multiple choice. He has told at least 10 different origin stories across DC media.",
+            "comics_the_one_rule_consequence": "The Joker has killed thousands. Batman has refused to kill him every single time. This is the defining moral paradox of their relationship — Batman's rule enables the Joker's continued existence. The Joker knows this and considers it the ultimate proof of his point."
+        },
+        "ras_al_ghul": {
+            "played_by": "Liam Neeson",
+            "alias": "Henri Ducard — the name he uses recruiting Bruce from the Bhutanese prison. The decoy Ra's al Ghul is played by Ken Watanabe.",
+            "role": "Leader of the League of Shadows. Trains Bruce Wayne. Primary villain of Batman Begins.",
+            "mission": "Destroy Gotham — which the League considers the world's greatest source of corruption. Claims responsibility for the fall of Rome, the Black Plague, the Great Fire of London, and a previous Gotham economic collapse.",
+            "relationship_with_bruce": "A genuine mentor. He sees Bruce's potential and makes a real offer. Bruce's absolute refusal to kill is the irreconcilable difference between them.",
+            "death": "Defeated by Batman on the Wayne monorail. Left on a runaway train as Batman escapes. The train crashes. Ra's al Ghul dies. Appears to Bruce as a hallucination in The Dark Knight Rises while Bruce is imprisoned in the Pit.",
+            "comics_note": "In the comics Ra's al Ghul is centuries old due to the Lazarus Pits — pools of regenerative liquid in secret locations worldwide. Has sought Batman as successor and son-in-law via Talia for decades. His ecological extremism — believes humanity must be radically reduced to save the planet — makes him one of Batman's most ideologically coherent villains. None of the Lazarus Pit mythology appears in Nolan's films."
+        },
+        "bane": {
+            "played_by": "Tom Hardy",
+            "origin": "Born in The Pit — an ancient underground prison. His mother, daughter of a local warlord, was imprisoned there and died. Bane protected the infant Talia al Ghul until she escaped. He was attacked and permanently injured in retaliation for Talia's escape.",
+            "the_mask": "Provides constant analgesic gas that keeps his pain just below unbearable. Without it he is immediately incapacitated. Batman damages it in their final fight — Bane is left in agony and momentarily helpless. Selina Kyle shoots him dead before he recovers.",
+            "relationship_with_talia": "Completely devoted to Talia al Ghul. His entire mission is to honour Ra's al Ghul's legacy for her sake — not his own ideology.",
+            "league_history": "Ra's al Ghul rescued him from the Pit. Trained him in the League of Shadows. Ra's later excommunicated him — Bane reminded him too much of the hell where his wife had been imprisoned.",
+            "fight_with_batman": "Comprehensively outmatches Batman physically and tactically in their first fight. Breaks Bruce's back and throws him into the Pit. A direct reference to Batman: Knightfall (1993).",
+            "comics_note": "In the comics Bane uses Venom — a steroid injected directly into his brain to achieve superhuman strength. He is equally a genius tactician. His methodical plan — releasing all of Arkham's prisoners to exhaust Batman before the final confrontation — is one of the most intelligent villain strategies in Batman history. The Nolan version replaces Venom with the pain mask and keeps the tactical intelligence.",
+            "voice": "Designed with Tom Hardy and Nolan as a patrician, educated contrast to his physical brutality — deliberately unclear and strange to suggest a man who learned language entirely from books in a prison."
+        },
+        "talia_al_ghul": {
+            "played_by": "Marion Cotillard",
+            "cover_identity": "Miranda Tate — Wayne Enterprises board member and clean energy philanthropist.",
+            "true_identity": "Talia al Ghul — daughter of Ra's al Ghul, the real child who escaped the Pit, the actual mastermind of The Dark Knight Rises.",
+            "motivation": "Revenge for her father's death. Completion of Ra's al Ghul's mission to destroy Gotham.",
+            "the_pit_scar": "The triangular scar on her back visible during her love scene with Bruce matches Bane's own scar — both mark them as former Pit prisoners. A clue most viewers miss on first viewing.",
+            "death": "Mortally wounded when Batman destroys the truck carrying the bomb. Dies believing her plan has succeeded. She is wrong.",
+            "comics_note": "In the comics Talia al Ghul has had a long, complex relationship with Batman — sometimes ally, sometimes enemy. She is the mother of Damian Wayne, Bruce's biological son, who becomes Robin 5."
+        },
+        "selina_kyle": {
+            "played_by": "Anne Hathaway",
+            "role": "Master thief. Ambiguous morality — operates entirely for her own survival until the end. Never called Catwoman on screen.",
+            "key_action": "Kills Bane with the Batpod cannon at the moment he has Batman at his mercy. Does not hesitate.",
+            "comics_note": "Catwoman in the comics has one of the longest and most complex histories in the Batman universe — a genuine antihero. Her relationship with Batman is the most romantically charged of any character. They have kissed, worked together, and in some continuities married. In some storylines she runs the East End of Gotham as its protector. She steals from the rich, protects the genuinely powerless, and makes no apologies for either."
+        },
+        "john_blake": {
+            "played_by": "Joseph Gordon-Levitt",
+            "legal_name": "Robin John Blake — revealed in the final scene of The Dark Knight Rises.",
+            "role": "GCPD officer who still believes in Batman when the rest of Gotham has turned against him. Figures out Bruce Wayne is Batman independently.",
+            "how_he_deduces_it": "He recognises the look — a child who masks grief and rage with a hard, controlled front. He saw it in his own mirror after his parents died. He saw the same look on Bruce Wayne's face at the orphanage years before.",
+            "robin_amalgam_explained": {
+                "dick_grayson_elements": "Orphan. Becomes a law enforcement officer. The blue stripe on his jacket in the Batcave scene references Nightwing — Dick Grayson's hero identity after he outgrew Robin.",
+                "jason_todd_elements": "Lifelong working-class anger. Orphan. Background of poverty and loss.",
+                "tim_drake_elements": "Deduced Bruce Wayne's secret identity entirely on his own without being told — Tim Drake's defining trait in the comics."
+            },
+            "the_name_robin": "Jonathan Nolan described it as a wink — acknowledging Robin without putting him in the costume. Christian Bale had stated he would not play Batman in any film that included Robin. Nolan agreed the traditional Robin had no place in his world. The name is the tribute.",
+            "what_happens_next": "Finds the Batcave via coordinates left by Bruce. Rises on the platform where the Batsuit is kept. The film ends there. Gordon-Levitt confirmed Nolan intended no sequel. The ending is thematic — the symbol has been passed on.",
+            "comics_context": "Dick Grayson served as Batman twice in the comics — once when Bruce was believed dead after Final Crisis. Blake becoming Batman rather than Robin is consistent with this tradition."
+        }
+    },
+    "equipment": {
+        "batsuit": {
+            "batman_begins_version": "Prototype military Kevlar — assembled from parts ordered through shell companies to obscure origin. Rigid, uncomfortable, hot. Christian Bale could not turn his head in it.",
+            "dark_knight_version": "Completely redesigned. Over 100 individual urethane armour plates on a flexible medical-grade material base. Separated cowl and neck piece — Bale could now turn his head. Lighter, more mobile. Allows the Keysi Fighting Method to be properly filmed.",
+            "comics_note": "In the comics the Batsuit is a full tactical system — sonar, night vision, oxygen supply, EMP shielding, fire retardant. Batman has designed specialised suits for specific threats including a Kryptonite-shielded suit for fighting Superman."
+        },
+        "tumbler": {
+            "description": "The Batmobile in Nolan's trilogy. Based on a military bridge-laying vehicle designed to leap gaps — never worked as intended. Repurposed by Lucius Fox.",
+            "capabilities": "Six-wheel drive. Jet engine for boosting. Capable of leaping significant gaps. Front-mounted rocket launcher. Transforms into launch platform for the Batpod when destroyed.",
+            "real_vehicle": "Fully functional. Approximately $300,000 to build per unit. Three built for The Dark Knight Rises.",
+            "comics_reference": "Design directly inspired by the tank-like Batmobile in Frank Miller's The Dark Knight Returns (1986)."
+        },
+        "batpod": {
+            "description": "Two-wheeled vehicle emerging from the destroyed Tumbler chassis. Wide 508mm tyres front and rear. Rider lies belly-down. Steering controlled by shoulder movement, not hands.",
+            "development": "Nolan built the prototype in his garage with production designer Nathan Crowley. Six built total. Only stuntman Jean Pierre Goy could ride it after months of training.",
+            "in_film": "Emerges from Tumbler wreckage in The Dark Knight truck chase. Used by Selina Kyle to kill Bane in The Dark Knight Rises."
+        },
+        "memory_cloth_cape": {
+            "description": "Material designed for military tents that takes a rigid aerodynamic shape when an electrical current is applied via the gauntlets. Allows controlled gliding — not powered flight.",
+            "limitation": "Cannot generate lift. Batman can cross large distances from height but cannot gain altitude.",
+            "notable_use": "Batman deploys it gliding from Hong Kong's tallest building in The Dark Knight opening — a wingsuit-style deployment from a fixed-wing skydive."
+        },
+        "the_bat": {
+            "description": "Batman's aerial vehicle introduced in The Dark Knight Rises. A ducted fan aircraft — essentially a flying vehicle capable of hovering and strafing at low altitude through urban environments.",
+            "significance": "Batman uses it to carry the nuclear bomb out over the bay in the final sequence. The autopilot — fixed by Bruce months earlier — is how he survives."
+        },
+        "sonar_surveillance": {
+            "description": "Uses every active mobile phone in Gotham as a sonar node — turning the entire city into a single massive echolocation array to locate the Joker.",
+            "ethical_issue": "Lucius Fox considers it a grotesque invasion of privacy. Agrees to operate it once only and builds in a self-destruct.",
+            "comics_reference": "Based on DC Comics' Brother Eye satellite — Batman's secret surveillance system built to monitor every meta-human on Earth, which went catastrophically wrong in the storyline The OMAC Project."
+        },
+        "gauntlet_fins": {
+            "description": "The cowl-shaped fins along Batman's forearms are functional weapons — used to strike opponents and block blades.",
+            "pattern_across_trilogy": "Used in all three films to destroy the primary villain's weapon at the climactic moment — Ra's al Ghul's sword in Batman Begins, the Joker's detonator in The Dark Knight, Bane's mask in The Dark Knight Rises."
+        }
+    },
+    "organisations": {
+        "league_of_shadows": {
+            "purpose": "Ancient secret society dedicated to restoring balance by destroying civilisations deemed irredeemably corrupt.",
+            "claimed_history": "The fall of Rome, the Black Plague, the Great Fire of London, a previous Gotham economic collapse — all claimed as League operations.",
+            "gotham_plan_film_1": "Vaporise Scarecrow's fear toxin through Gotham's water supply using a stolen Wayne Enterprises microwave emitter. Deliver the emitter to Wayne Tower via Thomas Wayne's monorail. Destroy Gotham from within.",
+            "gotham_plan_film_3": "Convert Bruce Wayne's fusion reactor into a nuclear bomb. Give Gotham five months of false hope under occupation. Detonate.",
+            "comics_note": "In the comics called the League of Assassins or Brotherhood of the Demon. Ra's al Ghul's version motivated by ecological extremism — humanity as a plague. Nolan combined elements from multiple comic versions."
+        },
+        "gcpd": {
+            "batman_begins": "Deeply corrupt. Most officers on mob payroll. Gordon almost entirely isolated as an honest cop.",
+            "dark_knight": "Improving — Batman and Gordon have cleaned out much of the corruption.",
+            "dark_knight_rises": "Eight years later — largely legitimate. Almost entirely trapped underground by Bane for months.",
+            "major_crimes_unit": "Gordon's division in The Dark Knight. Based on DC Comics series Gotham Central — a comic depicting the GCPD as a functioning police department operating in Batman's shadow."
+        },
+        "wayne_enterprises": {
+            "role": "Gotham's largest corporation. Thomas Wayne used it for genuine philanthropy including the city's public monorail. Bruce uses the Applied Sciences division as Batman's R&D arm.",
+            "applied_sciences": "Run by Lucius Fox. Provides all Batman equipment under cover of failed military contracts.",
+            "the_dent_act": "Passed after Harvey Dent's supposed heroic death. Gave law enforcement sweeping anti-organised crime powers. Kept Gotham at peace for eight years. Built on a lie."
+        }
+    },
+    "key_locations": {
+        "gotham_city": {
+            "real_world_filming": "Chicago primarily. Pittsburgh for The Dark Knight Rises. Hong Kong for Hong Kong sequences.",
+            "comics_note": "Gotham is New York City's dark mirror — same geography, same social pathologies, corruption turned to maximum. Built on corruption from the ground up. The city itself seems to resist being saved.",
+            "nolan_approach": "Deliberately stripped away the gothic excess of Burton's films. Made Gotham a recognisable modern American city — glass towers, elevated trains, institutional buildings."
+        },
+        "wayne_manor": {
+            "description": "The Wayne family estate outside Gotham. Burned down at the end of Batman Begins by Ra's al Ghul. Rebuilt. Contains the Batcave entrance via the well Bruce fell into as a child.",
+            "batcave": "Accessed through the well. The bat colony that terrified Bruce as a child still lives there. Houses the Batsuit, vehicles, computer systems, and laboratory. Contains a glass case with the Robin costume at the end of The Dark Knight Rises."
+        },
+        "crime_alley": {
+            "description": "The alley where Thomas and Martha Wayne were murdered. Once called Park Row — a prosperous neighbourhood that changed entirely after their deaths.",
+            "comics_note": "Bruce makes an annual pilgrimage there on the anniversary of his parents' deaths in the comics. Leslie Thompkins — a doctor who comforted young Bruce that night — runs a free clinic there for decades. Never mentioned in Nolan's films."
+        },
+        "the_pit": {
+            "description": "An ancient underground prison — a deep cylindrical shaft with a single opening of light at the top. Prisoners can attempt the climb out. Almost no one succeeds. The climb without a rope works because the fear of death without a safety net forces full commitment.",
+            "significance": "Where Bane was born. Where Talia al Ghul spent her early years. Where Bruce Wayne is imprisoned in The Dark Knight Rises. His escape — the ropeless climb — mirrors his first leap off a building in Batman Begins.",
+            "ra_s_hallucination": "Ra's al Ghul appears to Bruce as a hallucination in the Pit — the mentor who taught him about fear, now returning as a vision when Bruce needs to remember what he learned."
+        },
+        "arkham_asylum": {
+            "description": "Gotham's psychiatric facility. Located on the Narrows — an island in Gotham's river — in Batman Begins. Scarecrow is its chief psychiatrist.",
+            "comics_note": "Named after Arkham, Massachusetts — a Lovecraftian reference. In the comics chronically underfunded, ineffectively run, catastrophic security. The original Dr Amadeus Arkham who founded it eventually went insane himself and was committed there."
+        }
+    },
+    "themes": {
+        "fear": "Primary theme of Batman Begins. Bruce's childhood fear of bats becomes Batman's greatest weapon. Ra's teaches that to use fear against others you must first master your own. Scarecrow weaponises fear as a literal chemical toxin.",
+        "chaos_vs_order": "Primary theme of The Dark Knight. The Joker is pure chaos — he burns his half of the mob's money to prove the point. His thesis: order is a performance that collapses under pressure. He is partially right.",
+        "the_symbol": "Through-line of all three films. Batman is not a man, he is a symbol. The symbol must be more resilient than the man. The trilogy ends by proving the symbol survives Bruce Wayne.",
+        "pain_and_sacrifice": "Primary theme of The Dark Knight Rises. The full cost of being Batman — physical, emotional, personal — comes due. Bruce pays everything.",
+        "the_one_rule": "Batman does not kill. This single constraint defines his entire existence, creates the Joker problem, and is the philosophical question the trilogy never stops asking.",
+        "escalation": "Established at the end of Batman Begins — Batman's existence escalates crime into something worse. The Joker is the direct consequence of Batman. Bane is the consequence of the Joker. Batman creates the very threat he fights by existing."
+    },
+    "batman_general_mythology": {
+        "origin": {
+            "core": "Bruce Wayne witnesses the murder of his parents Thomas and Martha Wayne outside a theatre by a mugger. He swears on their graves to wage a lifelong war on crime. He spends years training mind and body to the absolute limit before returning to Gotham as Batman.",
+            "joe_chill": "The mugger who killed the Waynes. In some comics versions his crime was random. In others he was hired by mob boss Lew Moxon, making the Waynes' deaths targeted rather than opportunistic.",
+            "the_bat_symbol": "On his first night attempting vigilantism Bruce fails completely and nearly dies. A bat crashes through his window. He chooses the bat because bats terrified him as a child — to convert his greatest fear into a weapon, to become what he feared so that what he feared becomes what criminals fear.",
+            "year_one": "Batman: Year One (Frank Miller, 1987) is the definitive modern origin. Batman's catastrophic first night. His decision to become something more than a man. His early partnership with Gordon as the only honest cop in a corrupt city. The direct template for Nolan's Batman Begins.",
+            "training": "In the comics Bruce spends 12-15 years training worldwide — criminology at Cambridge, martial arts across Asia, escapology under Zatara, forensics, chemistry, disguise. He is the world's greatest detective as well as its greatest martial artist."
+        },
+        "the_robins": {
+            "overview": "Five characters have held the Robin mantle in DC Comics. Robin was introduced in 1940 because Batman had no one to talk to — his creators wanted a Watson figure. Sales nearly doubled immediately after Robin's introduction.",
+            "dick_grayson_robin_1": {
+                "background": "Circus acrobat. Parents murdered by mob boss Boss Zucco demanding protection money from Haly's Circus. Bruce Wayne was in the audience and recognised in Dick the same grief he had known. Takes Dick in as his ward.",
+                "becomes_nightwing": "Outgrows Robin. Develops his own hero identity as Nightwing — based in Blüdhaven. Later serves as Batman himself twice when Bruce Wayne is believed dead.",
+                "nolan_connection": "John Blake becomes a cop like Dick did. The blue jacket stripe in the Batcave scene is a direct visual reference to Nightwing's blue costume."
+            },
+            "jason_todd_robin_2": {
+                "background": "A street kid caught stealing the wheels off the Batmobile. Rough, angry, working class, deeply damaged. His anger made him reckless.",
+                "death": "1988. DC ran a reader phone vote — call one number for Jason to live, another to die. The kill vote won by 72 votes. The Joker beats Jason with a crowbar and leaves him in a warehouse with a bomb. Jason dies trying to shield his mother. Batman keeps the Robin costume in a glass case in the Batcave as a permanent reminder of his failure.",
+                "red_hood": "Jason is later resurrected through a Lazarus Pit. Returns as the Red Hood — a morally grey anti-hero who kills criminals. Confronts Batman about why the Joker was allowed to live after killing him.",
+                "nolan_connection": "John Blake's lifelong anger and working class background mirror Jason Todd."
+            },
+            "tim_drake_robin_3": {
+                "background": "The most intellectually gifted Robin. As a child watched footage of Robin's acrobatics and recognised them as identical to Dick Grayson's circus act — deduced both identities independently. Approached Batman and made the case for himself.",
+                "later": "Becomes Red Robin when Damian Wayne takes the Robin mantle.",
+                "nolan_connection": "John Blake deduces Bruce Wayne's identity entirely on his own — Tim Drake's defining trait."
+            },
+            "stephanie_brown_robin_4": {
+                "background": "Daughter of villain Cluemaster. Originally the Spoiler — became a vigilante to spite her father. Briefly given the Robin mantle by Bruce, then fired for disobeying orders. Later became Batgirl.",
+                "nolan_connection": "No connection — not referenced."
+            },
+            "damian_wayne_robin_5": {
+                "background": "Bruce Wayne's biological son with Talia al Ghul. Raised by the League of Assassins from birth. The most violent and complicated Robin — genuinely struggles with his instinct to kill. Eventually develops his own moral code.",
+                "nolan_connection": "Talia al Ghul is in The Dark Knight Rises — Damian Wayne exists as a theoretical possibility in the Nolan universe but is never referenced."
+            },
+            "john_blake_nolan_amalgam": "An orphan like Grayson and Todd. A cop like Grayson became. Anger and working class background like Todd. Deduced Batman's identity like Drake. Legal name Robin. The blue jacket stripe references Nightwing. A composite tribute to all three primary Robins packed into one original character. Confirmed as intentional by Jonathan Nolan."
+        },
+        "key_villains_beyond_trilogy": {
+            "joker_comics_deep": {
+                "the_killing_joke": "Alan Moore (1988). Possible origin — failed comedian, one catastrophically bad day, chemical vat. The Joker himself says his memory is unreliable — he prefers his past multiple choice. He shoots Barbara Gordon, paralyses her, kidnaps and tortures Commissioner Gordon to prove anyone breaks given one bad day. Gordon survives intact. The final page — Batman reaching for the Joker while both laugh — the only moment of genuine connection between them.",
+                "barbara_gordon": "Commissioner Gordon's daughter. Shot by the Joker in The Killing Joke, paralysed from the waist down, becomes Oracle — a master information broker and hacker who becomes arguably more important than Batman to the overall operation of Gotham's heroes.",
+                "the_moral_paradox": "The Joker has killed thousands across DC Comics. Batman has refused to kill him every single time. His rule enables the Joker's continued existence. The Joker knows this and considers it the ultimate proof of his point."
+            },
+            "penguin": "Oswald Cobblepot. Crime boss operating through legitimate business — primarily the Iceberg Lounge nightclub. Sophisticated, well-connected, uses respectability as cover. Never appears in the Nolan trilogy.",
+            "riddler": "Edward Nygma or Edward Nashton. Compulsive need to prove his intelligence — cannot commit a crime without leaving a puzzle clue. His obsession is his weakness. Appears in The Batman (2022) as a serial killer targeting Gotham's corrupt elite.",
+            "mr_freeze": "Victor Fries. Cryogenics scientist. Wife Nora kept frozen to prevent death from terminal illness. Commits crimes to fund research to save her. One of Batman's most genuinely tragic villains — not evil by nature. His definitive origin created by Paul Dini for Batman: The Animated Series (1992). Never appears in the Nolan trilogy.",
+            "poison_ivy": "Pamela Isley. Botanist given plant-based powers. Views humanity as the planet's disease. Committed to ecological preservation. Never appears in the Nolan trilogy.",
+            "ra_s_al_ghul_comics": "Centuries old due to Lazarus Pits — pools of regenerative liquid in secret locations worldwide. Has sought Batman as successor and son-in-law via Talia for decades. Motivated by genuine ecological extremism. One of Batman's most ideologically coherent villains because his logic is internally consistent even as his methods are monstrous. None of the Lazarus Pit mythology appears in Nolan's films."
+        },
+        "definitive_comics": {
+            "batman_year_one_1987": "Frank Miller and David Mazzucchelli. Batman's first year. Corrupt Gotham. Gordon as the isolated honest cop. The direct template for Nolan's Batman Begins.",
+            "the_dark_knight_returns_1986": "Frank Miller. An aged Bruce Wayne comes out of retirement in a dystopian future Gotham. The Tumbler's design is directly influenced by this book's tank-like Batmobile. The copycat Batmen in The Dark Knight's opening reference this book's Sons of Batman vigilante gang.",
+            "the_killing_joke_1988": "Alan Moore. The Joker's possible origin. Barbara Gordon paralysed. Gordon's ordeal. The final unanswered question of Batman and Joker's relationship. Partial inspiration for The Dark Knight's Joker characterisation.",
+            "the_long_halloween_1996": "Jeph Loeb. Batman, Gordon, and Harvey Dent's three-way alliance against the Falcone mob. Harvey's fall into Two-Face. The direct template for The Dark Knight's central triangle and Harvey Dent storyline.",
+            "knightfall_1993": "Chuck Dixon and Doug Moench. Bane methodically exhausts Batman then breaks his back. Jean-Paul Valley replaces Bruce as Batman — more brutal and ruthless. Bruce recovers and reclaims the mantle. Template for The Dark Knight Rises.",
+            "a_death_in_the_family_1988": "Jim Starlin. Jason Todd's death at the Joker's hands decided by reader phone vote. The glass case memorial in the Batcave. Batman's defining failure and ongoing guilt.",
+            "batman_no_mans_land_1999": "Gotham is devastated by an earthquake and abandoned by the US government. Gordon holds on with a diminished GCPD. Batman fights to reclaim the city. A structural influence on The Dark Knight Rises' occupied Gotham sections.",
+            "gotham_central_2003": "Ed Brubaker and Greg Rucka. The GCPD's perspective — operating as a real police department in Batman's shadow. The Major Crimes Unit is taken directly from this series for The Dark Knight."
+        },
+        "batman_across_all_media": {
+            "1966_tv_series": "Adam West and Burt Ward. Camp, colourful, deliberately absurd. Made Batman a mainstream pop culture figure but nearly killed the comics version by associating him purely with comedy.",
+            "batman_animated_series_1992": "Considered the definitive Batman by many — including many comics writers. Bruce Timm and Paul Dini. Kevin Conroy as Batman, Mark Hamill as the Joker. Introduced Harley Quinn. Created Mr Freeze's definitive tragic origin. Treated the material with complete seriousness. Still the standard for animated superhero storytelling.",
+            "burton_films_1989_1992": "Tim Burton's gothic, expressionist Gotham. Michael Keaton's Batman — unconventional casting that proved transformative. Jack Nicholson's Joker. Michelle Pfeiffer's Catwoman — widely considered the definitive film version. Batman Returns is darker and stranger than any Batman film before Nolan.",
+            "schumacher_films_1995_1997": "Batman Forever and Batman & Robin. Progressive camp escalation. Nipples on the Batsuit. Joel Schumacher later apologised publicly for Batman & Robin. Critically destroyed the franchise. Directly responsible for the eight-year gap before Nolan's reboot.",
+            "nolan_trilogy_2005_2012": "The definitive modern film Batman. Grounded, psychological, practical. Set the tone and standard for all subsequent superhero films. Still the benchmark against which all superhero cinema is measured.",
+            "the_batman_2022": "Matt Reeves. Robert Pattinson. Year Two Batman — still learning, more detective than fighter. Noir-influenced. Gotham as a city drowning in corruption and rain. The Riddler as a meticulous serial killer targeting the corrupt elite. Widely praised as the most faithful adaptation of the detective aspect of Batman ever filmed."
+        },
+        "batman_philosophy": {
+            "the_one_rule": "Batman does not kill. In his earliest 1939 comic appearances he did kill — shot a vampire, threw a thug off a roof. DC editorial shut this down almost immediately. The no-kill rule has been permanent since and is the central tension of virtually every major Batman story.",
+            "why_the_bat": "To convert his greatest childhood fear into a weapon. To become what he feared, so that what he feared becomes what criminals fear. The theatricality is the point — an idea cannot be arrested or killed. A man can.",
+            "bruce_is_the_mask": "The most important philosophical point of the Nolan trilogy, stated by Rachel Dawes in Batman Begins — Batman is the real face. Bruce Wayne is the mask. The billionaire playboy persona is a performance designed to divert suspicion. The man underneath has a single, unending purpose.",
+            "why_batman_endures": "He is one of the only major superheroes with no actual superpowers. His capabilities — physical, intellectual, financial, tactical — are all theoretically achievable by a human being at the extreme limit. This makes him simultaneously more relatable and more aspirational than powered heroes. Anyone could be Batman. Almost no one could be Superman.",
+            "the_detective": "Often overlooked in film adaptations — Batman is in the comics the world's greatest detective. His full title in DC lore is the World's Greatest Detective. He has solved cases that stumped Superman, the Flash, and every other hero. The Batman (2022) is the first major film to put this aspect of the character at the centre."
+        }
+    }
+}

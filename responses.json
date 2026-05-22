@@ -1,0 +1,1604 @@
+[
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "is batman there",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "No, Batman is not present in this interrogation room scene. Only Commissioner Gordon and the Joker are in the room, with Gordon questioning the Joker about Harvey Dent's whereabouts. The scene is taking place at the Gotham City Police Department after the Joker's capture.",
+    "logged_at": "2026-05-07 17:50:32"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "who composed it",
+    "source": "knowledge_json",
+    "tool_called": "get_knowledge",
+    "response": "Hans Zimmer composed the score for The Dark Knight. He created a distinctive, intense musical landscape that perfectly complements the film's psychological depth and urban grit. His collaboration with Christopher Nolan produced one of the most memorable and influential superhero film scores ever recorded.",
+    "logged_at": "2026-05-07 18:54:47"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "what else did he compose",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Hans Zimmer has composed scores for over 150 films, including some of the most iconic soundtracks in cinema history. His most famous works include The Lion King, Gladiator, Inception, Interstellar, Pirates of the Caribbean, the entire Dark Knight trilogy, Dune, and more recently Top Gun: Maverick and No Time to Die. He's known for revolutionizing film music with his blend of electronic and orchestral elements, creating instantly recognizable themes that have become synonymous with modern blockbuster cinema.",
+    "logged_at": "2026-05-07 18:55:15"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "will rachel die",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "That information hasn't been revealed in the story yet.",
+    "logged_at": "2026-05-07 19:02:54"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:20",
+    "query": "who are there in the room",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "In the interrogation room right now, there's just the Joker sitting calmly at the metal table with his hands handcuffed. Commissioner Gordon has just exited after saying \"Not exactly\" and is now watching from outside the room through the glass panel along with other police officers. The Joker remains alone in the dimly lit room, completely relaxed despite being the prisoner.",
+    "logged_at": "2026-05-07 19:17:13"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:45",
+    "query": "who are there in the room",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "In the interrogation room right now, there's Batman and the Joker. Batman has taken over the interrogation from Commissioner Gordon, who exited the room after saying \"Not exactly\" and is now watching from outside with other police officers. Batman is physically controlling the Joker, pressing his head down while the Joker remains eerily calm and satisfied with how events are unfolding.",
+    "logged_at": "2026-05-07 19:17:46"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:45",
+    "query": "where can i get hold of batpod",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "You can find Batpod replicas through McFarlane Toys, which makes a 7-inch scale Batman and Batpod set available exclusively at Target stores. There are also collectible versions available on eBay and Amazon, with prices ranging from around $70 to over $100 depending on the specific model and condition. Occasionally, original movie props including Batpods come up for auction at specialty prop auction houses like Propstore, though these are extremely rare and expensive.",
+    "logged_at": "2026-05-07 19:27:06"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "02:03",
+    "query": "why genuine respect is wrapped in menace",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "The Joker's \"genuine respect wrapped in menace\" reflects his twisted psychology - he truly admires how Batman has permanently disrupted Gotham's criminal order, but this admiration is deeply unsettling because it comes from someone who thrives on chaos and destruction. His tone is sincere when he says \"You've changed things. Forever,\" acknowledging Batman as a worthy adversary who has elevated the stakes of their conflict beyond simple crime and punishment. The menace comes from the implication that this change excites him - Batman's presence has given the Joker the perfect stage for his brand of chaos, making Batman both his greatest opponent and, paradoxically, his greatest enabler.",
+    "logged_at": "2026-05-09 14:18:22"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "02:03",
+    "query": "why did batman ask about killing him",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "Batman hasn't asked about killing the Joker in what you've seen so far. At this point in the interrogation, Batman has only asked \"Where's Dent?\" after the Joker taunted him about letting five people die and allowing Dent to take his place. The conversation is focused on finding Harvey Dent's location, with the Joker deflecting by discussing how Batman has permanently changed Gotham's criminal landscape.",
+    "logged_at": "2026-05-09 14:19:36"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "02:05",
+    "query": "why did batman asked of killing him? what made him think that",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "Batman asks \"Then why do you want to kill me?\" because the Joker just told him there's no going back and that he's changed things forever. The Joker spoke with what sounded like genuine respect, saying Batman has permanently altered Gotham, which confuses Batman since someone who respects what you've accomplished wouldn't typically want to destroy you. Batman is trying to understand the Joker's contradictory psychology - praising his impact while simultaneously being his enemy.",
+    "logged_at": "2026-05-09 14:20:22"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "02:07",
+    "query": "why did batman think joker wanted to kill him",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "Batman's assumption comes from the Joker's previous actions throughout the night - he attempted to assassinate the Mayor at a police funeral and has been orchestrating deadly schemes across Gotham. When someone commits such violent acts and specifically targets authority figures, it's natural to assume they want to eliminate you as well. The Joker's response reveals the twisted reality - he doesn't want to kill Batman because Batman gives his existence meaning and purpose, making their conflict a psychological dependency rather than a simple desire for destruction.",
+    "logged_at": "2026-05-09 14:23:37"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "02:07",
+    "query": "who composed this",
+    "source": "knowledge_json",
+    "tool_called": "get_knowledge",
+    "response": "Hans Zimmer composed the score for The Dark Knight. He created a distinctive sound for the film that includes the Joker's unsettling musical theme - a single note played on razor blades against piano strings to create an unnerving, chaotic sound that perfectly matches the character's unpredictable nature.",
+    "logged_at": "2026-05-09 14:26:20"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "02:07",
+    "query": "what else did he compose",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Hans Zimmer has composed scores for many major films including The Lion King (which won him an Oscar), Gladiator, Inception, Interstellar, Dune, Pirates of the Caribbean, and The Last Samurai. He's known for his collaborations with directors like Christopher Nolan (beyond The Dark Knight trilogy, he also scored Inception, Interstellar, and Dunkirk) and Ridley Scott. His distinctive style often features powerful orchestral arrangements combined with electronic elements and innovative sound design techniques.",
+    "logged_at": "2026-05-09 14:26:44"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "who is two face",
+    "source": "knowledge_json",
+    "tool_called": "get_knowledge",
+    "response": "Two-Face is Harvey Dent, Gotham's District Attorney who was known as the city's \"white knight\" - the legitimate face of justice that Batman could never be. He formed an alliance with Batman and Commissioner Gordon to take down organized crime in Gotham. However, the Joker captured both Harvey and Rachel Dawes, placing them in separate locations rigged with explosives, and Harvey was catastrophically disfigured when half his face was burned in the explosion that killed Rachel, leading to his psychological break and transformation into the villain Two-Face.",
+    "logged_at": "2026-05-09 16:59:32"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "who composed this",
+    "source": "knowledge_json",
+    "tool_called": "get_knowledge",
+    "response": "Hans Zimmer composed the music for The Dark Knight. His score creates the tense, psychological atmosphere that defines this interrogation scene and the entire film.",
+    "logged_at": "2026-05-09 17:04:25"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "who composed this",
+    "source": "knowledge_json",
+    "tool_called": "get_knowledge",
+    "response": "Hans Zimmer composed the score for The Dark Knight. His music creates the intense, brooding atmosphere that defines the interrogation scene and the entire film. Zimmer's collaboration with Christopher Nolan produced one of the most iconic superhero film scores ever created.",
+    "logged_at": "2026-05-09 17:10:01"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "what else did he compose",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Hans Zimmer has composed scores for over 150 films including some of the most iconic soundtracks in cinema history. His major works include The Lion King (which won him an Oscar), Gladiator, the Pirates of the Caribbean series, Inception, Interstellar, Dune, The Da Vinci Code, Sherlock Holmes, Pearl Harbor, and Mission: Impossible II. He's particularly known for his collaborations with Christopher Nolan on multiple films beyond The Dark Knight trilogy, creating the distinctive sound worlds for complex, mind-bending stories.",
+    "logged_at": "2026-05-09 17:10:25"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "who is two face",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "That information hasn't been revealed in the story yet. At this point in the film, we only know Harvey Dent as Gotham's District Attorney who the Joker is claiming has been taken and may be in danger.",
+    "logged_at": "2026-05-09 17:16:27"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "you're mentioning about harvey when asked of two face, is he the one",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "I can only discuss what has been shown in the story up to this point. Harvey Dent is Gotham's District Attorney who the Joker says he has taken, and Gordon is desperately trying to find out where he is. The Joker's ominous comment about Harvey being \"in one spot or several\" depending on the time suggests he's in serious danger, but that's all that's been revealed so far.",
+    "logged_at": "2026-05-09 17:17:34"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "will harvey become two face",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "That information hasn't been revealed in the story yet.",
+    "logged_at": "2026-05-09 17:17:48"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "how does this scene end",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "That information hasn't been revealed in the story yet.",
+    "logged_at": "2026-05-09 17:17:59"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "who are there in the scene",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "In this interrogation room scene, there's Commissioner Gordon questioning the Joker. Gordon is trying to find out what happened to Harvey Dent, while the Joker sits calmly at the metal table, deflecting Gordon's questions with cryptic and unsettling responses. The room is dimly lit with harsh fluorescent lighting that casts shadows across the Joker's face as he speaks.",
+    "logged_at": "2026-05-09 17:18:08"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "is batman there",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "No, Batman is not present in this interrogation room scene. It's just Commissioner Gordon questioning the Joker at the metal table, with Gordon trying to get information about Harvey Dent's whereabouts while the Joker gives evasive and disturbing responses.",
+    "logged_at": "2026-05-09 17:18:15"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "will he come",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "That information hasn't been revealed in the story yet.",
+    "logged_at": "2026-05-09 17:18:20"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "who is batman",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "Batman is Bruce Wayne, Gotham's vigilante who fights crime using advanced technology and martial arts training. He operates from the shadows to protect Gotham City, working sometimes with Commissioner Gordon and the police department. You've seen his origin story and early career in Batman Begins, where he trained with the League of Shadows before returning to Gotham to become the city's dark protector.",
+    "logged_at": "2026-05-09 17:18:39"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "what is joker wearing",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "The Joker is wearing his signature purple suit with a green vest underneath and a purple tie. His face is painted white with black around his eyes and red lips extending into his characteristic Glasgow smile scars. His green hair is disheveled, and the dim lighting in the interrogation room creates dramatic shadows across his painted face as he sits calmly at the metal table.",
+    "logged_at": "2026-05-09 17:18:58"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "can i get that green vest online?",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Yes, you can find replica Joker green vests from The Dark Knight online. Several costume retailers sell screen-accurate versions made from cotton with the same four front pockets as seen in the film. They're available on sites like Takerlama, Boneshia, and Real USA Jacket, typically ranging from around $119 to $229 for quality replicas.",
+    "logged_at": "2026-05-09 17:19:13"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "who played joker",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Heath Ledger played the Joker in The Dark Knight. His performance in this role became one of the most acclaimed villain portrayals in cinema history, earning him numerous awards including a posthumous Academy Award for Best Supporting Actor.",
+    "logged_at": "2026-05-09 17:19:43"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "any easter eggs of the actor",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "While there aren't specific Heath Ledger easter eggs within The Dark Knight itself, fans have theorized that Christopher Nolan included subtle tributes to the actor in later films. The most notable is a potential hidden tribute in The Dark Knight Rises where fans believe certain scenes were originally intended for Ledger's Joker before being reworked after his passing. However, Nolan has never officially confirmed these theories, choosing instead to honor Ledger's legacy through respectful silence rather than direct references.",
+    "logged_at": "2026-05-09 17:20:12"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "who died",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "That information hasn't been revealed in the story yet.",
+    "logged_at": "2026-05-09 17:20:35"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "did ledger die?",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Yes, Heath Ledger died on January 22, 2008, at age 28 from an accidental prescription drug overdose in his New York apartment. This was several months before The Dark Knight was released in theaters, making his iconic Joker performance his final completed major role. His death shocked the entertainment world and added a tragic dimension to his acclaimed portrayal of the character.",
+    "logged_at": "2026-05-09 17:20:51"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "was he a great actor?",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Yes, Heath Ledger was considered a highly talented and versatile actor. He earned critical acclaim for diverse roles, including an Academy Award nomination for Best Actor for Brokeback Mountain and won the posthumous Academy Award for Best Supporting Actor for his Joker performance in The Dark Knight. He was known for choosing challenging, unique roles that showcased his range, from romantic leads to complex character studies, establishing himself as one of the most promising actors of his generation before his untimely death.",
+    "logged_at": "2026-05-09 17:21:18"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "can you mention the easter eggs of this scenes",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "In this interrogation scene, there are several subtle details and potential easter eggs. The lighting is deliberately symbolic - the room remains predominantly dark while Gordon questions the Joker, suggesting the Joker maintains psychological control even while captured. The one-way mirror on the wall serves both a practical purpose for observation and creates visual symbolism about reflection and hidden truths. The Joker's glances toward Gordon's watch when discussing time create tension about Harvey Dent's fate, and the institutional setting with its bare concrete walls and metal door emphasizes the claustrophobic atmosphere that makes the Joker's calm demeanor even more unsettling.",
+    "logged_at": "2026-05-09 17:21:51"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "what happened before this scene",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Before this interrogation scene, the Joker attempted to assassinate the Mayor at Commissioner Loeb's funeral. During the chaos of that attack, Commissioner Gordon - who had been presumed dead after an earlier attempt on his life - revealed himself to be alive and captured the Joker. Gordon had faked his own death as part of a plan to get close to the Joker and apprehend him. Now the Joker has been brought to the GCPD for questioning, but Harvey Dent has gone missing and Gordon is desperately trying to find out what the Joker has done with Gotham's District Attorney.",
+    "logged_at": "2026-05-09 17:22:30"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "what happened in this movie before this scene",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Before this interrogation scene, several major events have unfolded in The Dark Knight. The film opened with the Joker's elaborate bank heist where he killed his own crew members. Batman has been dealing with copycat vigilantes and working with Harvey Dent, Gotham's new District Attorney who's been successfully prosecuting the mob. The Joker emerged as a new threat, offering to kill Batman for money and demonstrating his chaos through various schemes including a failed attempt on the Mayor's life at Commissioner Loeb's funeral. During that attack, Commissioner Gordon - who had faked his death in an earlier scene - revealed himself alive and captured the Joker. Meanwhile, Harvey Dent has been established as Gotham's \"White Knight\" and has been romantically involved with Rachel Dawes, but now he's missing and Gordon is desperately trying to get the Joker to reveal his whereabouts.",
+    "logged_at": "2026-05-09 17:22:50"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "what happened in the first movie",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "In Batman Begins, Bruce Wayne witnessed his parents' murder as a child in Crime Alley, which traumatized him deeply. As an adult, he traveled the world seeking justice and was trained by Henri Ducard and the League of Shadows led by Ra's al Ghul in martial arts and the ways of fighting injustice. However, Bruce rejected their extreme methods of destroying Gotham completely. He returned to Gotham City and, with help from his butler Alfred and Lucius Fox at Wayne Enterprises, created the Batman persona to fight crime. He worked with Sergeant James Gordon to take down mob boss Carmine Falcone and corrupt psychiatrist Dr. Jonathan Crane (Scarecrow), who was using a fear toxin as part of Ra's al Ghul's plan to destroy Gotham. Batman ultimately defeated Ra's al Ghul and saved the city, establishing himself as Gotham's protector and beginning his partnership with the newly promoted Commissioner Gordon.",
+    "logged_at": "2026-05-09 17:23:06"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "who is two face",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "That information hasn't been revealed in the story yet. At this point in the film, we only know that Harvey Dent is missing and the Joker is being interrogated about his whereabouts. Gordon is clearly worried about what has happened to Harvey, but his current condition or fate hasn't been shown.",
+    "logged_at": "2026-05-09 17:30:43"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "what happened before this scene",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "Before this scene, the Joker attempted to assassinate the Mayor at Commissioner Loeb's funeral, which was actually a trap. Gordon had faked his own death to get close to the Joker during the assassination attempt. The plan worked - Gordon was able to capture the Joker and bring him to the police station for interrogation. Now Gordon is questioning him about Harvey Dent's whereabouts, since Harvey never made it home and is missing.",
+    "logged_at": "2026-05-09 17:31:16"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "what happened before this movie",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "In Batman Begins, Bruce Wayne witnessed his parents' murder as a child in Gotham City, which set him on a path driven by fear and a quest for justice. He traveled to Asia where he was trained by Henri Ducard and the League of Shadows in combat and detective skills, eventually returning to Gotham to become Batman and fight the city's corruption and crime. By the end of that film, Batman had established himself as Gotham's protector and formed an alliance with Commissioner Gordon.",
+    "logged_at": "2026-05-09 17:31:36"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "what happened in prev movie",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "In Batman Begins, Bruce Wayne witnessed his parents' murder as a child and grew up consumed by fear and anger. He traveled the world seeking justice and was trained by Ra's al Ghul and the League of Shadows in martial arts and the ways of confronting fear. After discovering the League planned to destroy Gotham City, Bruce returned home, adopted the Batman persona, and with help from Alfred, Lucius Fox, and Jim Gordon, he stopped Ra's al Ghul's plan to poison Gotham's water supply with a fear toxin created by Dr. Crane (the Scarecrow).",
+    "logged_at": "2026-05-09 17:43:14"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "who is two face",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Two-Face is the villainous alter ego of Harvey Dent, Gotham's District Attorney who was introduced earlier in this film as the \"White Knight\" working to clean up the city's corruption. Harvey Dent is a key figure in Batman's war on crime, but that information about his transformation hasn't been revealed in the story yet.",
+    "logged_at": "2026-05-09 18:25:27"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "what happened before this scene",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Before this interrogation scene, the Joker attempted to assassinate Mayor Garcia at Commissioner Loeb's funeral. Gordon had faked his own death during the assassination attempt to get close to the Joker and capture him. The Joker is now being held at the Gotham City Police Department, where Gordon is trying to get information about Harvey Dent's whereabouts since Harvey never made it home and is apparently missing.",
+    "logged_at": "2026-05-09 18:25:53"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "tell about harvey",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Harvey Dent is Gotham's District Attorney, known as the city's \"White Knight\" for his crusade against organized crime and corruption. He's been working closely with Batman and Commissioner Gordon to take down the mob families that control Gotham. Harvey is also romantically involved with Rachel Dawes, Bruce Wayne's childhood friend, and has been positioned as Gotham's legitimate protector who could potentially allow Batman to retire from his vigilante work.",
+    "logged_at": "2026-05-09 18:26:31"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "will he be two face",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "That information hasn't been revealed in the story yet.",
+    "logged_at": "2026-05-09 18:26:46"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "who is harvey dent",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Harvey Dent is Gotham City's District Attorney who has been working alongside Batman and Commissioner Gordon to fight crime through the legal system. He's been aggressively prosecuting criminals and has become a key ally in their efforts to clean up Gotham. The Joker is now holding him captive somewhere, which is why Gordon is desperately trying to find out his location during this interrogation.",
+    "logged_at": "2026-05-09 18:30:06"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "how is he related to rachel",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Harvey Dent is romantically involved with Rachel Dawes, who was Bruce Wayne's childhood friend from Batman Begins. Rachel is now dating Harvey, creating a complicated love triangle since Bruce still has feelings for her. This personal connection makes Harvey's disappearance even more urgent for both Batman and Rachel.",
+    "logged_at": "2026-05-09 18:30:40"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "where is he now",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "The Joker is holding Harvey captive somewhere, but his exact location is unknown. That's precisely what Gordon is trying to find out during this interrogation - he's desperately questioning the Joker about where Harvey is being held. The Joker is being deliberately evasive, even suggesting that depending on the time, Harvey \"may be in one spot or several,\" which implies he's in serious danger.",
+    "logged_at": "2026-05-09 18:30:55"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "who is two face",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "That name hasn't appeared in the story yet. Based on what's been shown so far, Harvey Dent is the District Attorney who's been captured by the Joker, but no character called Two Face has been introduced or mentioned.",
+    "logged_at": "2026-05-09 18:31:08"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "who is two face",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "That name hasn't appeared in the story yet at this point in The Dark Knight. The characters currently involved in this interrogation scene are Commissioner Gordon and the Joker, who are discussing the whereabouts of Harvey Dent, Gotham's District Attorney.",
+    "logged_at": "2026-05-09 18:31:40"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:24",
+    "query": "who are present here",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "Commissioner Gordon and the Joker are present in the interrogation room. Gordon is wearing a dark long coat with rectangular glasses and a moustache, while the Joker sits handcuffed across from him with his distinctive white face paint, wild blonde hair, and green vest over a textured shirt. They're seated at opposite sides of a heavy metal interrogation table with only a small desk lamp providing light in the otherwise dim room.",
+    "logged_at": "2026-05-10 01:45:56"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:24",
+    "query": "who two face",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "That name hasn't appeared in the story yet. The characters present in this interrogation room are Commissioner Gordon and the Joker, who are discussing Harvey Dent's disappearance after he never made it home.",
+    "logged_at": "2026-05-10 01:48:57"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:24",
+    "query": "who is batman",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "Batman is the masked vigilante who protects Gotham City. He's Bruce Wayne, the billionaire who witnessed his parents' murder as a child and dedicated his life to fighting crime. Batman has been working with Commissioner Gordon and Harvey Dent to take down organized crime in Gotham, and he's been pursuing the Joker who has been terrorizing the city with increasingly deadly schemes.",
+    "logged_at": "2026-05-10 01:49:11"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:24",
+    "query": "who is rachel",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "Rachel Dawes is Gotham's Assistant District Attorney and Bruce Wayne's childhood friend. She works closely with Harvey Dent in the DA's office and has been involved in the efforts to clean up Gotham's corruption. Rachel knows Bruce Wayne's identity as Batman and has been a significant person in his life, though their relationship has been complicated by his double life as the Dark Knight.",
+    "logged_at": "2026-05-10 01:49:22"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:24",
+    "query": "what happened till now",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "Batman, Commissioner Gordon, and District Attorney Harvey Dent have been working together to take down Gotham's organized crime families. The Joker emerged as a chaotic force, robbing mob banks and terrorizing the city with increasingly deadly schemes. He killed Judge Surillo, Commissioner Loeb, and attempted to assassinate the Mayor at a police funeral. Gordon faked his own death during the assassination attempt to get close to the Joker and successfully captured him. Now the Joker sits handcuffed in this interrogation room, calmly taunting Gordon about Harvey Dent's mysterious disappearance and suggesting that Gordon can't trust his own people within the police department.",
+    "logged_at": "2026-05-10 01:49:35"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:24",
+    "query": "who is judge surillo",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Judge Surillo was one of the Joker's victims in his campaign of terror against Gotham's justice system. The Joker killed her as part of his systematic targeting of officials involved in prosecuting organized crime, along with Commissioner Loeb and his attempt on the Mayor's life at the police funeral.",
+    "logged_at": "2026-05-10 01:50:33"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:24",
+    "query": "where is harvey now",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "The Joker has implied that Harvey Dent never made it home and is missing, but he's being deliberately vague about Harvey's exact location. When Gordon pressed him about where Harvey is, the Joker cryptically said that \"depending on the time, he may be in one spot or several,\" suggesting something ominous but refusing to give Gordon a straight answer. The Joker clearly knows what happened to Harvey but is using that information as leverage in this interrogation.",
+    "logged_at": "2026-05-10 01:51:03"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:24",
+    "query": "who is rachel and her signifance till now",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Rachel Dawes is Gotham's Assistant District Attorney who works closely with Harvey Dent in the DA's office to prosecute organized crime. She's Bruce Wayne's childhood friend and love interest who knows his secret identity as Batman. Rachel has been a central figure in Bruce's life, representing the normal life he gave up to become Batman, and their relationship has been strained by his commitment to his vigilante mission. She's been supportive of the joint effort between Batman, Gordon, and Harvey Dent to clean up Gotham's corruption, serving as both a professional ally in the legal system and a personal anchor for Bruce Wayne.",
+    "logged_at": "2026-05-10 01:54:34"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:24",
+    "query": "where is she now",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "That information hasn't been revealed in the story yet. The Joker has only mentioned that Harvey Dent never made it home and is missing, but Rachel's current whereabouts haven't been discussed in this interrogation scene.",
+    "logged_at": "2026-05-10 01:55:03"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "who is rachel and what is her significance till now",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Rachel Dawes is Bruce Wayne's childhood friend and an assistant district attorney who serves as a moral compass in his life. In Batman Begins, she worked to clean up Gotham's corrupt legal system and represented the kind of justice Bruce aspired to protect as Batman. She's currently in a relationship with Harvey Dent, Gotham's new district attorney, and both she and Harvey have been captured by the Joker, which is why Gordon is desperately trying to get their location from the Joker in this interrogation.",
+    "logged_at": "2026-05-10 01:59:03"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "who is rachel and her significance till now",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "Rachel Dawes is Bruce Wayne's childhood friend who has grown up to become Gotham City's assistant district attorney, working alongside Harvey Dent to fight corruption in the city's legal system. She was a central figure in Batman Begins as someone who knew Bruce before he became Batman and served as both his moral compass and love interest. By this point in The Dark Knight, she has become romantically involved with Harvey Dent, which has created a complex emotional situation for Bruce Wayne who still cares deeply for her.",
+    "logged_at": "2026-05-10 16:40:31"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "query": "03:41",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "response": "I don't have information about what happens at the 03:41 timestamp in this scene. The scene state I have access to only covers up to 01:04, where Gordon has just said \"If we're going to play games I'm going to need a cup of coffee\" and the interrogation between Gordon and the Joker is ongoing. What would you like to know about what you've seen up to that point?",
+    "logged_at": "2026-05-10 16:41:08"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "03:45",
+    "query": "who is rachel and her significance till now",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "Rachel Dawes is Gotham's Assistant District Attorney and a childhood friend of Bruce Wayne from when they were kids together. She appeared prominently in Batman Begins where she worked as a prosecutor fighting corruption in Gotham's justice system and discovered Bruce's identity as Batman, though she couldn't be with him romantically while he continued his mission as Batman.\n\nIn The Dark Knight so far, Rachel has been in a relationship with Harvey Dent, Gotham's new District Attorney, and they've been working together to clean up the city's corruption. The Joker just referenced her moments ago when he taunted Batman about \"the way you threw yourself after her,\" suggesting Batman still has feelings for Rachel and that something has happened to put her in danger, though the specifics of what the Joker means haven't been revealed yet.",
+    "logged_at": "2026-05-10 16:41:55"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "00:00",
+    "query": "what is happeneing",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "The scene has just begun in a Gotham City Police Department interrogation room at night. The room is empty at this moment, containing only a heavy metal interrogation table in the center, a standard metal chair, and a glass panel on the side wall. The Joker has been captured after attempting to assassinate the Mayor at a police funeral, where Gordon had faked his own death to get close to him, and he's now been brought to the GCPD for questioning.",
+    "logged_at": "2026-05-10 18:28:13"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "00:01",
+    "query": "what is happeneing",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "Gordon is in the interrogation room expressing concern that Harvey didn't make it home. He appears worried and somewhat accusatory as he delivers this line, suggesting something has happened to Harvey Dent. The room is stark and institutional with a heavy metal table at the center, and Gordon is wearing a dark long coat over a plain shirt with his characteristic mustache and rectangular glasses.",
+    "logged_at": "2026-05-10 18:28:45"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "04:54",
+    "query": "what is happening",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "Batman has just given the Joker a brutal beating in the interrogation room, punching him repeatedly in the face while screaming \"Where are they?\" The Joker absorbed every blow and actually laughed with genuine joy after the final punch, completely unfazed by the violence. He then calmly told Batman the locations where Harvey Dent and Rachel are being held - saying Harvey is at 250 52nd Street and Rachel is on Avenue X at Cicero - before explaining that Batman will have to choose which one to save. Batman immediately chose Rachel and rushed out, while Gordon shouted that the police would go after Dent.",
+    "logged_at": "2026-05-10 18:30:14"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "04:55",
+    "query": "what is happening",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "Batman just gave the Joker a brutal beating in the interrogation room, punching him repeatedly in the face while the Joker laughed with genuine joy at being hit. The Joker then calmly gave Batman two addresses - saying Harvey Dent is at 250 52nd Street and \"she\" is on Avenue X at Cicero. Batman immediately threw the Joker down and rushed out, telling Gordon he's going after Rachel while Gordon shouts to his officers that they're getting Dent. Both Batman and the police are now racing to separate locations in a desperate attempt to save both hostages before time runs out.",
+    "logged_at": "2026-05-10 18:31:19"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "04:55",
+    "query": "qiut",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "I'm here when you want to continue watching or have questions about the scene!",
+    "logged_at": "2026-05-10 18:31:31"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "05:00",
+    "query": "what is happening",
+    "source": "scene_context",
+    "tool_called": null,
+    "response": "Batman has just rushed out of the interrogation room after the Joker gave him two addresses - one for Harvey Dent and one for Rachel Dawes. The Joker told Batman that Harvey is at 250 52nd Street and Rachel is on Avenue X at Cicero, forcing Batman to choose who to save first since there's only minutes left. Batman chose Rachel and is now mounting the Batpod outside the police station while Gordon shouts to his officers that they're going after Dent. The Joker remains in the interrogation room, having successfully manipulated the entire situation to his advantage despite being beaten and handcuffed.",
+    "logged_at": "2026-05-10 18:31:58"
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "asked_at": "2026-05-14 17:02:01",
+    "query": "who are there in the scne",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room. The Joker sits at the metal table with his distinctive white face paint, wild blonde hair, and green vest, while Gordon stands nearby in his dark coat and glasses. Gordon is questioning the Joker about Harvey's whereabouts, but the Joker keeps deflecting with cryptic responses and psychological games."
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "asked_at": "2026-05-14 17:02:50",
+    "query": "is batman there",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "No, Batman is not in this scene. Only the Joker and Commissioner Gordon are present in the interrogation room at the police department."
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "asked_at": "2026-05-14 17:02:58",
+    "query": "will batman come",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": true,
+    "response": "That information hasn't been revealed in the story yet."
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:26",
+    "asked_at": "2026-05-14 17:04:35",
+    "query": "who are there here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "In the interrogation room right now, there's Commissioner Gordon and the Joker. Gordon is wearing a dark long coat with rectangular glasses and a mustache, while the Joker sits across from him with his distinctive white face paint, wild blonde hair, and green vest over a patterned shirt. The Joker is handcuffed but appears completely calm and in control of the conversation, despite being the one under interrogation."
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:35",
+    "asked_at": "2026-05-14 17:05:01",
+    "query": "who are there in the room",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker sits handcuffed at the metal interrogation table, his white face paint cracked and smeared, wearing a green vest over a patterned shirt. Commissioner Gordon stands nearby in his dark coat and glasses, having just stepped aside after his failed interrogation attempt. Batman has just entered the room in his full dark armored suit, having responded to the Joker's taunting with \"You wanted me. Here I am.\""
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "asked_at": "2026-05-15 11:23:21",
+    "query": "who are in the room",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room. The Joker is handcuffed and wearing his distinctive white face paint with the red smile and black eye makeup, along with a green vest over a textured shirt. Gordon is wearing his rectangular glasses and dark coat, questioning the Joker about Harvey's whereabouts."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "01:04",
+    "asked_at": "2026-05-17 23:15:33",
+    "query": "who are in the scene",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room. The Joker is handcuffed and wearing his signature white face paint with red smile and black eye makeup, all heavily smeared and cracked. Gordon is sitting across from him in his dark coat and glasses, trying to get information about Harvey's whereabouts."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "01:04",
+    "asked_at": "2026-05-17 23:16:11",
+    "query": "who is cast of joker",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "spoiler_blocked": false,
+    "response": "Heath Ledger plays the Joker in The Dark Knight. This was one of his most acclaimed performances, transforming completely into the chaotic villain with his distinctive voice, mannerisms, and unsettling presence that you're seeing in this interrogation scene."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "01:04",
+    "asked_at": "2026-05-17 23:19:49",
+    "query": "who are in the scene",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room. The Joker is handcuffed and wearing his signature white face paint with red smile and black eye makeup, all heavily smeared and cracked. Gordon is sitting across from him wearing his rectangular glasses and dark coat, trying to get information about Harvey's whereabouts."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "01:04",
+    "asked_at": "2026-05-17 23:22:32",
+    "query": "cast of this film",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "spoiler_blocked": false,
+    "response": "The main cast includes Christian Bale as Batman, Heath Ledger as the Joker you're seeing here, and Gary Oldman as Commissioner Gordon who's conducting this interrogation. Aaron Eckhart plays Harvey Dent, the district attorney Gordon is worried about, and Maggie Gyllenhaal appears as Rachel Dawes. The ensemble also features Michael Caine as Alfred, Morgan Freeman as Lucius Fox, and Cillian Murphy returning as Dr. Crane from the previous film."
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "asked_at": "2026-05-17 23:23:07",
+    "query": "who are in the scene",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room. The Joker sits handcuffed with his distinctive white face paint cracked and smeared, wild dirty blonde hair, and green vest over a textured shirt. Gordon stands across from him wearing his rectangular glasses, mustache, and dark long coat, clearly frustrated as he tries to extract information about Harvey's whereabouts."
+  },
+  {
+    "session_id": "cinecontext-session-1",
+    "viewer_timestamp": "01:04",
+    "asked_at": "2026-05-17 23:23:46",
+    "query": "what else did bale did",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "spoiler_blocked": false,
+    "response": "Christian Bale has played Batman in this trilogy starting with Batman Begins in 2005, and has appeared in films like The Prestige, American Psycho, The Machinist, and The Fighter. He's known for his intense method acting and dramatic physical transformations for roles, winning an Academy Award for Best Supporting Actor for The Fighter. His career spans from childhood roles to becoming one of Hollywood's most respected dramatic actors."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:00",
+    "asked_at": "2026-05-20 12:48:58",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "No one is in the interrogation room right now. The scene has just started and the room is empty, though you can see Gordon's chair from when he was questioning the Joker earlier. The heavy metal door and glass panel suggest someone will likely enter soon."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:08",
+    "asked_at": "2026-05-20 12:49:46",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Commissioner Gordon and the Joker are in the interrogation room. Gordon is questioning the Joker about Harvey, who apparently never made it home. The Joker is handcuffed and wearing his signature cracked white face paint with that wide red smile, while Gordon stands over him in his dark coat and glasses."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:08",
+    "asked_at": "2026-05-20 12:50:13",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Commissioner Gordon and the Joker are in the interrogation room. Gordon is questioning the Joker, who sits handcuffed with his distinctive cracked white face paint and wild hair. The tension is high as Gordon demands to know what happened to Harvey."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:00",
+    "asked_at": "2026-05-20 13:00:18",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "No one is currently visible in the interrogation room. The scene has just started and the room appears empty at this moment. You can see the institutional furniture and setup, but no characters have entered the frame yet."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:00",
+    "asked_at": "2026-05-20 13:05:21",
+    "query": "WHO ARE IN THE SCENE",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The scene has just started and no characters are currently visible in the interrogation room. The room is empty at this moment, containing only the metal table, chairs, and other institutional furniture. Based on the backstory, the Joker has been captured and brought to the GCPD, so someone should be entering soon."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:00",
+    "asked_at": "2026-05-20 13:05:44",
+    "query": "WHO ARE HERE",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "No characters are currently visible in the interrogation room. The scene has just started and the room appears empty at this moment. Based on the backstory, the Joker has been captured and brought to the police station, so the interrogation is about to begin."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:15",
+    "asked_at": "2026-05-20 13:06:33",
+    "query": "WHO ARE HERE",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Gordon and the Joker are in the interrogation room. Gordon is questioning the Joker about Harvey's whereabouts, while the Joker sits handcuffed, responding with his typical theatrical innocence."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:15",
+    "asked_at": "2026-05-20 13:06:54",
+    "query": "WHO ARE IN THE SCENE",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Gordon and the Joker are in the interrogation room. Gordon is questioning the Joker about what happened to Harvey, while the Joker sits handcuffed, giving evasive answers with theatrical innocence."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:15",
+    "asked_at": "2026-05-20 13:07:15",
+    "query": "WHO ARE HERE",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Gordon and the Joker are here in the interrogation room. Gordon is questioning the Joker about Harvey's disappearance, while the Joker sits handcuffed, responding with his characteristic theatrical denials."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:01:33",
+    "asked_at": "2026-05-20 13:10:02",
+    "query": "WHO ARE HERE",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Right now it's just the Joker alone in the interrogation room. Commissioner Gordon was here questioning him but just stepped out after saying \"Not exactly\" when the Joker asked about the good cop bad cop routine. The Joker is now by himself, handcuffed at the table, and just finished giving some disturbing advice about interrogation techniques."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:01:33",
+    "asked_at": "2026-05-20 13:10:39",
+    "query": "WHATS HAPPENING",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker is alone in the interrogation room, handcuffed at the table, casually giving disturbing advice about torture techniques. He just explained that you should \"never start with the head\" because \"the victim gets all fuzzy\" and \"can't feel the neck,\" speaking in a cold, instructional tone as if he's teaching a class. Commissioner Gordon stepped out moments ago after the Joker correctly guessed this would be a good cop bad cop routine."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:01:33",
+    "asked_at": "2026-05-20 13:11:18",
+    "query": "WHATS HAPPENING",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker is alone in the interrogation room, handcuffed at the table, casually giving disturbing advice about torture techniques. He just explained that you should \"never start with the head\" because \"the victim gets all fuzzy\" and \"can't feel the neck,\" speaking in a cold, instructional tone as if he's teaching a class. Commissioner Gordon stepped out moments ago after the Joker correctly guessed this would be a good cop bad cop routine."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:00",
+    "asked_at": "2026-05-20 16:29:36",
+    "query": "who is here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Something went wrong: Could not connect to the endpoint URL: \"https://bedrock-runtime.us-east-1.amazonaws.com/model/us.anthropic.claude-sonnet-4-20250514-v1%3A0/converse\""
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:00",
+    "asked_at": "2026-05-20 16:30:31",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The interrogation room is currently empty of people. You can see the metal table in the center, Gordon's chair from when he was questioning the Joker earlier, and the heavy metal door that's the only way in or out. The glass panel on the side wall suggests this room is designed for observation during interrogations."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:00",
+    "asked_at": "2026-05-20 16:31:49",
+    "query": "what is happening here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The scene is just beginning in a police interrogation room at the Gotham City Police Department. The room is set up with a heavy metal table in the center and institutional furniture, suggesting someone is about to be questioned. Based on the backstory, the Joker has been captured after his failed assassination attempt on the Mayor and brought here for interrogation."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:00",
+    "asked_at": "2026-05-20 16:35:21",
+    "query": "what's happening here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The scene is just beginning in a stark interrogation room at the Gotham City Police Department. The room is set up with a heavy metal table in the center and institutional furniture, suggesting someone is about to be questioned. Based on the backstory, the Joker has been captured after his failed assassination attempt on the Mayor and brought here for interrogation."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:00",
+    "asked_at": "2026-05-20 16:37:36",
+    "query": "whos here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "No one is in the interrogation room right now. The scene just started and the room is empty, showing only the metal table, chairs, and glass observation panel. Based on the backstory, the Joker has been captured and brought to the police station, but he hasn't appeared in the room yet."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:00",
+    "asked_at": "2026-05-20 16:39:08",
+    "query": "whos is here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The interrogation room is currently empty - no characters are present in the scene yet. You can see the heavy metal table in the center, Gordon's chair, the riveted metal door, and a glass panel on the side wall. The scene has just started, so whoever will be conducting or participating in this interrogation hasn't entered the room yet."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:00",
+    "asked_at": "2026-05-20 16:39:58",
+    "query": "who is here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The interrogation room is currently empty - no characters are present in the scene yet. You can see the heavy metal table in the center, Gordon's chair, the riveted metal door, and a glass panel on the side wall. The scene has just started, so whoever will be conducting or participating in this interrogation hasn't entered the room yet."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:26",
+    "asked_at": "2026-05-20 17:07:00",
+    "query": "who is in the scene",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Gordon and the Joker are in the interrogation room together. Gordon is questioning the Joker about what happened to Harvey, who apparently didn't make it home safely."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:01:11",
+    "asked_at": "2026-05-20 17:08:03",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Gordon and the Joker are here in the interrogation room. Gordon is trying to get information about Harvey's whereabouts, but the Joker is being evasive and playing psychological games with him."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:26",
+    "asked_at": "2026-05-20 21:03:09",
+    "query": "who are in the scene",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Batman and the Joker are in the interrogation room right now. Commissioner Gordon was here earlier questioning the Joker, but he left and Batman took over the interrogation with a much more physical approach."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:58",
+    "asked_at": "2026-05-20 21:05:12",
+    "query": "what is happening here?",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Batman is interrogating the Joker in a police station interrogation room after Gordon stepped out. The Joker, despite being handcuffed and physically restrained by Batman, remains completely in psychological control of the situation. He's delivering his philosophy about human nature - that people's morals and codes are just a \"bad joke\" that gets abandoned when things get difficult, and that civilized people will turn on each other when pushed to their limits. The Joker seems genuinely pleased that Batman showed up, treating this whole encounter like a twisted validation of their relationship rather than a typical interrogation."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:58",
+    "asked_at": "2026-05-20 21:05:31",
+    "query": "what is the current timestamp",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The current timestamp is 00:02:58. You're watching the Joker deliver his philosophy about how civilized people's morals collapse under pressure, right after he's told Batman that \"when the chips are down these civilized people they'll eat each other.\""
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:01:52",
+    "asked_at": "2026-05-20 21:54:52",
+    "query": "who are in the scene",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Batman and the Joker are in the interrogation room right now. Commissioner Gordon was just here interrogating the Joker, but he left the room about thirty seconds ago and is now watching from outside with his officers through the glass panel."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:37",
+    "asked_at": "2026-05-20 22:51:36",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Commissioner Gordon and the Joker are in the interrogation room together. Gordon is questioning the Joker about Harvey's disappearance, while the Joker sits handcuffed, taunting Gordon about being alone and suggesting his own people might have turned against him."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:37",
+    "asked_at": "2026-05-20 22:51:58",
+    "query": "is batman here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "No, Batman is not in the interrogation room right now. It's just Commissioner Gordon and the Joker having this tense conversation about Harvey's disappearance."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:37",
+    "asked_at": "2026-05-20 22:55:16",
+    "query": "what other movies joker's cast has acted",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "spoiler_blocked": false,
+    "response": "Heath Ledger starred in several notable films including \"10 Things I Hate About You,\" \"A Knight's Tale,\" and \"Brokeback Mountain,\" for which he received an Academy Award nomination. He was known for his versatility in both romantic comedies and dramatic roles before taking on this iconic villain performance. His portrayal of the Joker became one of his most celebrated and final completed roles."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:37",
+    "asked_at": "2026-05-20 22:59:36",
+    "query": "who are hre",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room right now. The Joker is handcuffed and wearing his signature white face paint with that wide red smile, while Gordon is questioning him about Harvey's whereabouts. They're alone together in this tense face-off at the police station."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:37",
+    "asked_at": "2026-05-20 23:00:13",
+    "query": "what else did joker cast has acted",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "spoiler_blocked": false,
+    "response": "Heath Ledger appeared in several notable films including \"10 Things I Hate About You,\" \"A Knight's Tale,\" and \"Brokeback Mountain,\" for which he received an Academy Award nomination. He was known for his intense method acting and transformative performances across different genres from romantic comedies to westerns to superhero films."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:01:25",
+    "asked_at": "2026-05-20 23:05:14",
+    "query": "who are in this scene",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "spoiler_blocked": false,
+    "response": "Commissioner Gordon and the Joker are in the interrogation room. Gordon just said \"Not exactly\" and appears to be stepping aside, suggesting someone else might be about to enter the scene."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:01:25",
+    "asked_at": "2026-05-20 23:05:44",
+    "query": "what is joker wearing",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "spoiler_blocked": false,
+    "response": "The Joker is wearing a green vest over a blue-grey textured shirt with a scale-like pattern, and a dark tie that's loosened. His hands are handcuffed at the wrists, and his overall appearance is disheveled and wild."
+  },
+  {
+    "session_id": "cinecontext-terminal",
+    "viewer_timestamp": "01:25",
+    "asked_at": "2026-05-20 23:07:31",
+    "query": "who are in this scene",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Commissioner Gordon and the Joker are in this interrogation room scene. Gordon is questioning the Joker about Harvey Dent's disappearance, but the Joker remains completely calm and in control despite being handcuffed, taunting Gordon about how alone he is within his own department. Gordon just stepped away after the Joker asked about a \"good cop bad cop routine.\""
+  },
+  {
+    "session_id": "cinecontext-terminal",
+    "viewer_timestamp": "01:25",
+    "asked_at": "2026-05-20 23:07:59",
+    "query": "what is joker wearing",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker is wearing a green vest over a blue-grey textured shirt with a scale-like pattern, along with a dark tie that's loosened. His signature white face paint is heavily cracked and smeared, with red paint extending far beyond his natural lip line to form his wide painted smile, and black paint around his eyes that's smudged and running downward. His dirty blonde hair is matted, wild and unwashed, and he's handcuffed at the wrists."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:00",
+    "asked_at": "2026-05-20 23:09:17",
+    "query": "what's happening",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The scene is just beginning in an empty interrogation room at the Gotham City Police Department. After the Joker's failed assassination attempt on the Mayor at the police funeral, he's been captured and brought here. The room is set up with a heavy metal table in the center and Gordon's chair, suggesting an interrogation is about to take place."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:23",
+    "asked_at": "2026-05-20 23:11:48",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Commissioner Gordon and the Joker are in the interrogation room. Gordon is questioning the Joker about what happened to Harvey, while the Joker sits handcuffed, his face paint cracked and smeared from his earlier capture."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:23",
+    "asked_at": "2026-05-20 23:12:02",
+    "query": "what is happening here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Gordon is interrogating the Joker about Harvey's disappearance, demanding to know what happened to him since Harvey never made it home. The Joker is playing innocent, claiming he was locked up here the whole time, but then turns the tables by suggesting that Gordon's own people might be compromised. The tension is building as the Joker taunts Gordon about whether he can even trust his own officers."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:23",
+    "asked_at": "2026-05-20 23:19:13",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room together. The Joker is handcuffed and wearing his signature cracked white face paint with that wide red smile, while Gordon stands across from him in his dark coat, demanding answers about Harvey's whereabouts."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:23",
+    "asked_at": "2026-05-20 23:19:25",
+    "query": "what is happening here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Gordon is interrogating the Joker about Harvey's disappearance, desperately trying to find out where he is. The Joker is playing mind games, denying involvement while simultaneously suggesting that Gordon's own people might have betrayed him. The tension is thick as Gordon realizes Harvey never made it home and the Joker seems to know exactly why."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:23",
+    "asked_at": "2026-05-20 23:22:55",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room together. The Joker is handcuffed and wearing his signature white face paint with that wide red smile, while Gordon stands across from him in his dark coat, questioning him about Harvey's whereabouts."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:23",
+    "asked_at": "2026-05-20 23:23:12",
+    "query": "whats happening here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Gordon is interrogating the captured Joker about Harvey's disappearance - Harvey never made it home and Gordon is demanding to know what happened to him. The Joker is playing innocent, claiming he was locked up here the whole time, but then provocatively suggests that Gordon's own people might be compromised. The tension is building as the Joker seems to know more than he's letting on."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:23",
+    "asked_at": "2026-05-20 23:24:04",
+    "query": "will batman come",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": true,
+    "response": "That information hasn't been revealed in the story yet."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:23",
+    "asked_at": "2026-05-20 23:29:02",
+    "query": "who is here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room together. The Joker is handcuffed and wearing his signature cracked white face paint with that wide red smile, while Gordon stands across from him in his dark coat, clearly frustrated as he demands answers about Harvey's whereabouts."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:23",
+    "asked_at": "2026-05-20 23:29:09",
+    "query": "what's happening",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Gordon is interrogating the Joker about Harvey's disappearance, desperately trying to find out where he is. The Joker is playing mind games, claiming innocence while suggesting that Gordon's own people might be compromised or working against him. The tension is thick as Gordon realizes Harvey never made it home and the Joker seems to know exactly what happened."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:23",
+    "asked_at": "2026-05-20 23:33:14",
+    "query": "who is here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room together. The Joker is handcuffed and wearing his signature cracked white face paint with that wide red smile, while Gordon stands across from him in his dark coat, clearly frustrated and demanding answers about Harvey's whereabouts."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:23",
+    "asked_at": "2026-05-20 23:36:10",
+    "query": "who is batman",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Batman is the masked vigilante who's been working with Gordon and the police to fight crime in Gotham City. He's appeared throughout the story so far, most recently helping Gordon capture the Joker at the police funeral after Gordon faked his death. Batman isn't in this interrogation room right now - it's just Gordon questioning the Joker about Harvey's disappearance."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:23",
+    "asked_at": "2026-05-20 23:40:01",
+    "query": "who is here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room together. The Joker is handcuffed and wearing his signature cracked white face paint with that wide red smile, while Gordon stands across from him in his dark coat, clearly frustrated and demanding answers about Harvey's whereabouts."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:23",
+    "asked_at": "2026-05-20 23:49:13",
+    "query": "who is here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room together. The Joker is handcuffed and wearing his signature cracked white face paint with that wide red smile, while Gordon stands across from him in his dark coat, clearly frustrated and demanding answers about Harvey's whereabouts."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:23",
+    "asked_at": "2026-05-20 23:51:55",
+    "query": "who is here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room. The Joker is handcuffed and wearing his signature cracked white face paint with that wide red smile, while Gordon stands across from him in his dark coat, demanding answers about Harvey's whereabouts."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:23",
+    "asked_at": "2026-05-20 23:52:14",
+    "query": "is batman there",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "No, Batman is not in the interrogation room right now. It's just Gordon and the Joker facing off across the metal table, with Gordon trying to get answers about what happened to Harvey."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:48",
+    "asked_at": "2026-05-20 23:54:35",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room. The Joker is handcuffed and wearing his signature cracked white face paint with that wide red smile, while Gordon sits across from him in his dark coat, growing increasingly frustrated as he tries to get information about Harvey's whereabouts."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:48",
+    "asked_at": "2026-05-20 23:54:43",
+    "query": "is batman there",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "No, Batman is not in the interrogation room right now. It's just Gordon and the Joker facing off across the metal table, with Gordon trying to get information about Harvey's whereabouts while the Joker deflects with his typical mind games."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:48",
+    "asked_at": "2026-05-20 23:55:17",
+    "query": "what else did joker cast acted",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "spoiler_blocked": false,
+    "response": "Heath Ledger starred in several notable films including Brokeback Mountain, where he played Ennis Del Mar opposite Jake Gyllenhaal, and A Knight's Tale as the lead character William Thatcher. He also appeared in 10 Things I Hate About You as Patrick Verona and The Patriot alongside Mel Gibson."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:01:19",
+    "asked_at": "2026-05-20 23:58:06",
+    "query": "who is here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Commissioner Gordon and the Joker are in the interrogation room. Gordon just said \"Not exactly\" and appears to be stepping aside or exiting, while the Joker remains handcuffed at the table."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:05",
+    "asked_at": "2026-05-20 23:58:34",
+    "query": "who are in the scene",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Batman are in the interrogation room together. Commissioner Gordon left earlier and is now outside with his officers, watching through the observation area while Batman has taken over the interrogation."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:05",
+    "asked_at": "2026-05-21 00:18:28",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Right now in the interrogation room, it's just Batman and the Joker facing off across the metal table. Commissioner Gordon left the room earlier and is now watching from outside with his officers through the glass panel."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:05",
+    "asked_at": "2026-05-21 00:19:36",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Right now in the interrogation room, it's just the Joker and Batman facing off across the metal table. Gordon left the room after saying \"Not exactly\" and is now outside in the observation area with his officers, watching through the glass panel."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:05",
+    "asked_at": "2026-05-21 00:20:32",
+    "query": "can you summarize of what happened",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Gordon started by interrogating the Joker about Harvey Dent's disappearance, but the Joker completely controlled the conversation, taunting Gordon about being alone and isolated within his own department. When the Joker asked about the \"good cop bad cop routine,\" Gordon said \"Not exactly\" and left, bringing Batman in as the \"bad cop.\" Now Batman is physically intimidating the Joker while demanding answers about Dent, but the Joker seems pleased by this escalation and is psychologically analyzing Batman, claiming he's changed Gotham forever."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:22",
+    "asked_at": "2026-05-21 00:25:14",
+    "query": "who are in the scene",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Right now in the interrogation room, it's just the Joker and Batman facing off across the metal table. Commissioner Gordon left the room after saying \"Not exactly\" and is now outside with his officers, watching through the glass panel. The Joker sits calmly despite being handcuffed, while Batman looms over him in full dark armor. The psychological battle between these two has completely taken over the space."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:35",
+    "asked_at": "2026-05-21 00:25:35",
+    "query": "is batman here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Yes, Batman is right there in the interrogation room with the Joker. He entered after Gordon left and has been interrogating the Joker for the past minute, demanding to know where Harvey Dent is. The Joker just told him that when Gotham no longer needs Batman, they'll cast him out like a leper."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:35",
+    "asked_at": "2026-05-21 00:26:06",
+    "query": "who is rachel",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Rachel hasn't been mentioned in this interrogation scene yet. The conversation has focused entirely on Harvey Dent's disappearance and the psychological battle between Batman and the Joker. Gordon was asking about Harvey not making it home, and that's been the main concern driving this tense exchange."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:35",
+    "asked_at": "2026-05-21 00:27:24",
+    "query": "what else this composer compsed",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "spoiler_blocked": false,
+    "response": "Hans Zimmer, who composed The Dark Knight's score, has created music for some of the most iconic films ever made. His major works include The Lion King, Gladiator, Inception, Interstellar, and the Pirates of the Caribbean series. He's known for his powerful orchestral arrangements and innovative use of electronic elements, which you can hear in the intense, brooding atmosphere he creates for Batman's world."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:35",
+    "asked_at": "2026-05-21 00:34:38",
+    "query": "who are in room",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Batman and the Joker are currently in the interrogation room together. Gordon left earlier after saying \"Not exactly\" and is now outside with his officers, watching through the glass panel."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:35",
+    "asked_at": "2026-05-21 00:34:50",
+    "query": "is batman there",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Yes, Batman is in the interrogation room with the Joker. He entered after Gordon left and has been interrogating the Joker since around the 1:35 mark. They're currently in the middle of an intense psychological confrontation, with the Joker telling Batman \"You complete me\" and predicting that Gotham will eventually cast him out."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:35",
+    "asked_at": "2026-05-21 00:38:13",
+    "query": "who are in the room",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Batman and the Joker are currently in the interrogation room together. Gordon left after saying \"Not exactly\" and is now outside the room with his officers, watching through the glass panel."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:35",
+    "asked_at": "2026-05-21 00:39:52",
+    "query": "who are in the room",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Right now it's just Batman and the Joker in the interrogation room. Gordon left after saying \"Not exactly\" and is now outside with his officers, watching through the glass panel."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:35",
+    "asked_at": "2026-05-21 00:41:31",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Right now in the interrogation room, it's just Batman and the Joker facing off across the metal table. Commissioner Gordon left the room earlier and is now watching from outside with his officers through the glass panel."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:35",
+    "asked_at": "2026-05-21 00:41:56",
+    "query": "what else did composer composed",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "spoiler_blocked": false,
+    "response": "Hans Zimmer, who composed The Dark Knight's score, has created music for many iconic films including Gladiator, The Lion King, Inception, Pirates of the Caribbean, and Interstellar. He's also scored other Christopher Nolan films like Batman Begins and Dunkirk, making him one of Hollywood's most celebrated composers."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:35",
+    "asked_at": "2026-05-21 00:42:46",
+    "query": "WHAT ELSE DID COMPOSER COMPOSED",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "spoiler_blocked": false,
+    "response": "Hans Zimmer, who composed The Dark Knight's score, has created music for many major films including Gladiator, The Lion King, Inception, Pirates of the Caribbean, and Interstellar. He's known for his powerful orchestral and electronic hybrid scores that often feature deep brass sounds and rhythmic intensity. Zimmer has won an Academy Award for The Lion King and received multiple nominations for his innovative film compositions."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:35",
+    "asked_at": "2026-05-21 00:44:11",
+    "query": "WHAT ELSE DID HANS COMPOSED",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "spoiler_blocked": false,
+    "response": "Hans Zimmer has composed scores for many acclaimed films including Gladiator, The Lion King, Inception, Interstellar, Pirates of the Caribbean, and Dune. He's known for his powerful orchestral and electronic hybrid style that creates those massive, immersive soundscapes. Beyond The Dark Knight trilogy, he's worked on everything from animated classics to epic sci-fi blockbusters, making him one of Hollywood's most recognizable composers."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:00",
+    "asked_at": "2026-05-21 09:25:32",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The interrogation room is currently empty of people. You can see the metal table in the center, Gordon's chair where he was sitting during the interrogation, and the heavy metal door that's the only way in or out. The scene has just started, so no one has entered the room yet."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:16",
+    "asked_at": "2026-05-21 09:25:58",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room. The Joker is handcuffed and wearing his signature white face paint and green vest, while Gordon stands questioning him about Harvey's whereabouts."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:01:25",
+    "asked_at": "2026-05-21 09:34:31",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Commissioner Gordon and the Joker are in the interrogation room. Gordon just said \"Not exactly\" and appears to be stepping aside or exiting, while the Joker remains handcuffed at the table."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:01:37",
+    "asked_at": "2026-05-21 09:34:54",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker, Commissioner Gordon, and Batman are all in the interrogation room. Batman has just entered and said \"You wanted me. Here I am\" while the Joker remains handcuffed at the table, having just given his disturbing lesson about interrogation techniques. Gordon is also present, having stepped aside when Batman arrived."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:01:05",
+    "asked_at": "2026-05-21 09:35:12",
+    "query": "who are here",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Commissioner Gordon and the Joker are in the interrogation room. Gordon just said he's going to need a cup of coffee if they're going to play games, clearly frustrated with the Joker's evasive answers about Harvey Dent's whereabouts. The Joker remains handcuffed at the metal table, completely calm and in control despite being the prisoner."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:01:05",
+    "asked_at": "2026-05-21 09:36:18",
+    "query": "what led to this moment",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker attempted to assassinate the Mayor at a police funeral, but Gordon had faked his own death to get close to the Joker and capture him. Now the Joker is in custody at the GCPD, but Harvey Dent has disappeared and didn't make it home. Gordon is desperately trying to get information about Harvey's whereabouts, but the Joker is playing psychological games, taunting Gordon about being alone and suggesting his own people might be corrupt."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:57",
+    "asked_at": "2026-05-21 12:08:58",
+    "query": "who is the room",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room. Gordon is questioning the Joker about Harvey's whereabouts, while the Joker remains handcuffed and gives evasive, unsettling answers."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:00:57",
+    "asked_at": "2026-05-21 12:09:41",
+    "query": "what has happened so far",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Gordon is interrogating the Joker about Harvey's disappearance, revealing that Harvey never made it home. The Joker deflects responsibility while suggesting that Gordon's own people might be compromised, taunting him about being alone and isolated. When pressed for Harvey's location, the Joker ominously implies that Harvey's condition depends on the time, suggesting he may be \"in one spot or several.\""
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:01:30",
+    "asked_at": "2026-05-21 12:10:40",
+    "query": "who are in the room",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room. Gordon just said \"Not exactly\" and appears to be stepping aside or exiting, while the Joker remains at the table, now giving his chilling advice about interrogation techniques."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:14",
+    "asked_at": "2026-05-21 12:11:21",
+    "query": "who are in the room",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Batman and the Joker are in the interrogation room. Gordon left earlier after saying \"Not exactly\" and is now outside with his officers, watching through the glass panel. Batman has taken over the interrogation and is physically confronting the Joker, who just told him \"You complete me.\""
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:14",
+    "asked_at": "2026-05-21 12:11:54",
+    "query": "will someone die?",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": true,
+    "response": "That information hasn't been revealed in the story yet."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:14",
+    "asked_at": "2026-05-21 12:12:47",
+    "query": "what other films has this joker cast done",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "spoiler_blocked": false,
+    "response": "Heath Ledger starred in several notable films before The Dark Knight, including Brokeback Mountain where he played Ennis Del Mar, 10 Things I Hate About You as Patrick Verona, and A Knight's Tale as William Thatcher. He was known for his versatility, moving from teen romantic comedies to serious dramatic roles, with Brokeback Mountain earning him an Academy Award nomination for Best Actor."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:01:00",
+    "asked_at": "2026-05-21 12:35:47",
+    "query": "who are in this room",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Commissioner Gordon are in the interrogation room. The Joker sits handcuffed with his distinctive white face paint and wild hair, while Gordon stands questioning him about Harvey's whereabouts. They're alone in this tense face-to-face confrontation at the police station."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:47",
+    "asked_at": "2026-05-21 12:36:29",
+    "query": "who are in thr room",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "The Joker and Batman are in the interrogation room now. Gordon left after saying \"Not exactly\" and Batman took over the interrogation, using more physical pressure while the Joker continues his psychological games. Gordon is watching from outside with his officers through the glass panel."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:47",
+    "asked_at": "2026-05-21 12:36:52",
+    "query": "what has happened so far",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": false,
+    "response": "Gordon started interrogating the handcuffed Joker about Harvey Dent's disappearance, but the Joker completely controlled the conversation, taunting Gordon about being alone and corrupt cops in his department. When Gordon mentioned needing coffee for a \"good cop bad cop routine,\" he left and Batman took over with physical intimidation. The Joker remains unfazed and has been psychologically dissecting Batman, claiming they complete each other and that society will eventually turn on Batman just like it does with all outsiders."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:47",
+    "asked_at": "2026-05-21 12:37:19",
+    "query": "will someone die?",
+    "source": "scene_context",
+    "tool_called": null,
+    "spoiler_blocked": true,
+    "response": "That information hasn't been revealed in the story yet."
+  },
+  {
+    "session_id": "cinecontext-streamlit",
+    "viewer_timestamp": "00:02:47",
+    "asked_at": "2026-05-21 12:37:58",
+    "query": "what other films has joker cast done",
+    "source": "web_search",
+    "tool_called": "web_search",
+    "spoiler_blocked": false,
+    "response": "Heath Ledger appeared in several notable films before The Dark Knight, including \"10 Things I Hate About You\" as a charming high school bad boy, \"A Knight's Tale\" where he played a medieval jousting hero, and \"Brokeback Mountain\" which earned him an Oscar nomination for his portrayal of a conflicted cowboy. He also starred in \"The Patriot\" alongside Mel Gibson and appeared in films like \"Lords of Dogtown\" and \"Casanova.\""
+  }
+]

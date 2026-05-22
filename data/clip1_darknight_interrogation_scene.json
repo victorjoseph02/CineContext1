@@ -1,0 +1,477 @@
+{
+    "clip_id": "clip_01",
+    "film": "The Dark Knight",
+    "year": 2008,
+    "director": "Christopher Nolan",
+    "scene_title": "Joker Interrogation",
+    "duration": "00:04:55",
+    "scene_position_in_film": {
+        "film": "The Dark Knight (2008)",
+        "approximate_timestamp_in_full_film": "1 hour 4 minutes",
+        "what_just_happened": "The Joker attempted to assassinate the Mayor at a police funeral. Gordon faked his own death to get close to the Joker. The Joker was captured and brought to the GCPD.",
+        "what_is_about_to_happen": "Batman rushes to 250 52nd Street believing Rachel is there — but the Joker swapped the addresses. Batman arrives at Harvey Dent's location. Rachel dies in the explosion. Harvey survives catastrophically disfigured and becomes Two-Face.",
+        "scene_significance_in_story": "This is the Joker's masterstroke — the entire capture was deliberate. He needed to be inside the GCPD to trigger the next phase of his plan. The interrogation is not an interrogation. It is a performance he is running from the inside."
+    },
+    "location": {
+        "place": "Gotham City Police Department, Interrogation Room",
+        "city": "Gotham City",
+        "time_of_day": "Night",
+        "weather": "Interior",
+        "lighting": "Dim fluorescent overhead light, single small desk lamp on right side of table. Predominantly dark and shadowed. Joker's face frequently half lit, half in shadow.",
+        "room_details": "Bare concrete walls painted beige/cream. Heavy riveted metal door. Metal interrogation table. Two chairs — one used by Gordon, one by Joker. Glass panel on one side wall. Institutional, claustrophobic, no windows."
+    },
+    "characters": [
+        {
+            "name": "The Joker",
+            "played_by": "Heath Ledger",
+            "appearance": {
+                "face": "White face paint base, heavily cracked and smeared. Red paint extending far beyond natural lip line forming a wide painted smile. Black paint around both eyes, smudged and running downward.",
+                "hair": "Dirty blonde, matted, wild and unwashed",
+                "clothing": "Green vest over a blue-grey textured patterned shirt with a scale-like texture. Dark tie, loosened. Handcuffed at wrists at scene start."
+            },
+            "behavior": "Completely calm and composed throughout. Leans back, slouches, smiles. Physically relaxed even when being slammed — absorbs every punch and impact without losing composure. Between blows he stretches himself out with a sigh as if settling in to receive more. Laughs wildly and joyously after being punched. Psychologically dominant despite being the captive. Tilts head when making a point."
+        },
+        {
+            "name": "Commissioner Gordon",
+            "played_by": "Gary Oldman",
+            "appearance": {
+                "face": "Moustache, rectangular glasses, stern expression",
+                "clothing": "Dark long coat, plain shirt underneath"
+            },
+            "behavior": "Says 'Not exactly' as the handover signal before exiting. Joins officers in the observation area outside. Watches from the exterior angle with officers. Says 'It's in control' from outside. Frantically tries to push the door open when Batman begins beating Joker — but the chair Batman wedged holds the door shut. Still waiting at the door when Batman exits at the end. Rushes to police cars shouting 'We're getting Dent' to his officers."
+        },
+        {
+            "name": "Batman",
+            "played_by": "Christian Bale",
+            "appearance": {
+                "face": "Full dark cowl and mask. Grey mouth and chin visible below mask. Jaw tight throughout, lips parted wide with rage during physical escalation.",
+                "clothing": "Full dark armoured Batsuit with bat symbol on chest. Black gauntlets with fins along forearms. Cape."
+            },
+            "behavior": "Takes over from Gordon immediately and physically. Deliberately wedges Gordon's chair against the door to lock out Gordon and the officers — a conscious act of breaking his own code. Escalates physically when psychological approach fails. Screams his questions. Punches Joker in the face multiple times. Fully loses control. Exits fast and mounts the Batpod immediately — having been completely manipulated into going to the wrong address."
+        }
+    ],
+    "objects": [
+        {
+            "name": "Metal interrogation table",
+            "description": "Heavy institutional metal table, centre of room",
+            "significance": "Joker is slammed face down onto it hard during the physical escalation. The surface of the confrontation."
+        },
+        {
+            "name": "Desk lamp",
+            "description": "Single small lamp on the right side of the table",
+            "significance": "Primary light source for the first half of the scene. Creates the half-lit shadowed effect on Joker's face."
+        },
+        {
+            "name": "Heavy metal door",
+            "description": "Riveted institutional door, the only entrance and exit to the room",
+            "significance": "Batman deliberately wedges Gordon's chair against it from inside to stop officers intervening. Gordon can be seen pushing it from outside — it does not open."
+        },
+        {
+            "name": "Gordon's chair",
+            "description": "Standard metal chair — the one Gordon was sitting in during the interrogation",
+            "who_has_it": "Batman takes it and wedges it against the door",
+            "significance": "Batman's most deliberate act of breaking his own rules in this scene. He physically locks out the law to beat an unarmed restrained prisoner."
+        },
+        {
+            "name": "Glass side wall panel",
+            "description": "Glass section on the side wall of the interrogation room",
+            "significance": "Batman slams Joker into it during the beating — Joker had just gotten up from the table and was stretching himself out when Batman returns and slams him into the glass."
+        },
+        {
+            "name": "Handcuffs",
+            "description": "Standard metal handcuffs on Joker's wrists",
+            "who_has_it": "Joker",
+            "significance": "Joker is restrained throughout the entire beating — he cannot fight back. Makes Batman's violence more morally significant and Joker's composure more unsettling."
+        },
+        {
+            "name": "Batman's gauntlets",
+            "description": "Black armoured gloves with sharp fins along the forearm",
+            "who_has_it": "Batman",
+            "significance": "Used to punch Joker in the face multiple times, slam him against the table and glass wall."
+        },
+        {
+            "name": "Batpod",
+            "description": "Batman's two-wheeled vehicle — low to the ground, wide tyres, no conventional frame, no handlebars in the traditional sense",
+            "state": "Parked outside the police building",
+            "significance": "Visible in the exterior shot as Batman exits. Batman mounts it immediately — the speed of departure shows how completely he has been manipulated into urgency."
+        },
+        {
+            "name": "Police cars",
+            "description": "Multiple police vehicles with flashing red and blue lights parked outside the building",
+            "significance": "Gordon rushes to them at the end. He and his officers will go to Dent's real location — 250 52nd Street — while Batman goes to the wrong one."
+        }
+    ],
+    "scenes": [
+        {
+            "timestamp_start": "00:00:00",
+            "timestamp_end": "00:01:15",
+            "action_summary": "Commissioner Gordon interrogates the Joker alone in the interrogation room. Joker is handcuffed but completely calm and in control. He taunts Gordon about Harvey Dent's disappearance and about how alone Gordon is within his own department.",
+            "dialogue": [
+                {
+                    "timestamp": "00:00:00",
+                    "speaker": "Gordon",
+                    "line": "Harvey didn't never made it home.",
+                    "tone": "Worried, accusatory"
+                },
+                {
+                    "timestamp": "00:00:05",
+                    "speaker": "Joker",
+                    "line": "Of course not.",
+                    "tone": "Flat, unsurprised, almost amused"
+                },
+                {
+                    "timestamp": "00:00:07",
+                    "speaker": "Gordon",
+                    "line": "What have you done with him?",
+                    "tone": "Demanding"
+                },
+                {
+                    "timestamp": "00:00:09",
+                    "speaker": "Joker",
+                    "line": "Me? I was right here.",
+                    "tone": "Innocent, theatrical"
+                },
+                {
+                    "timestamp": "00:00:16",
+                    "speaker": "Joker",
+                    "line": "Who did you leave him with? Your people? Assuming of course that they are still your people and not moronies.",
+                    "tone": "Casually provocative, slightly sing-song"
+                },
+                {
+                    "timestamp": "00:00:30",
+                    "speaker": "Joker",
+                    "line": "Does it depress you Commissioner? To know just how alone you really are.",
+                    "tone": "Soft, almost sympathetic — making it worse"
+                },
+                {
+                    "timestamp": "00:00:45",
+                    "speaker": "Gordon",
+                    "line": "Where is he?",
+                    "tone": "Urgent, losing patience"
+                },
+                {
+                    "timestamp": "00:00:47",
+                    "speaker": "Joker",
+                    "line": "What's the time?",
+                    "tone": "Casual, deflecting"
+                },
+                {
+                    "timestamp": "00:00:48",
+                    "speaker": "Gordon",
+                    "line": "What difference does that make?",
+                    "tone": "Frustrated"
+                },
+                {
+                    "timestamp": "00:00:50",
+                    "speaker": "Joker",
+                    "line": "Well depending on the time, he may be in one spot or several.",
+                    "tone": "Darkly playful, deliberate"
+                },
+                {
+                    "timestamp": "00:01:02",
+                    "speaker": "Gordon",
+                    "line": "If we're going to play games I'm going to need a cup of coffee.",
+                    "tone": "Sardonic, giving up on this approach"
+                },
+                {
+                    "timestamp": "00:01:15",
+                    "speaker": "Joker",
+                    "line": "The good cop bad cop routine?",
+                    "tone": "Knowing, slightly amused"
+                }
+            ],
+            "visuals": "Gordon and Joker sit across from each other at the metal interrogation table. Single desk lamp is the main light source — Joker's face half lit, half in deep shadow. Joker's hands clasped calmly on the table, handcuffed. Gordon leans forward tensely. Joker leans back, completely relaxed. Camera alternates between close ups of both faces.",
+            "camera": "Medium two-shot establishing the room, then alternating close ups on each face. Low angle on Joker at times to suggest psychological dominance despite being the captive.",
+            "sound": "Near silence. Institutional fluorescent hum. No music. Voices low and controlled.",
+            "mood": "Controlled, suffocating tension. Joker holds all the power despite being the prisoner. Gordon is visibly failing."
+        },
+        {
+            "timestamp_start": "00:01:15",
+            "timestamp_end": "00:01:45",
+            "action_summary": "Gordon says 'Not exactly' — the handover signal answering Joker's question — then exits to join officers in the exterior observation area. Batman takes over immediately and physically. Joker greets the transition with satisfaction.",
+            "dialogue": [
+                {
+                    "timestamp": "00:01:16",
+                    "speaker": "Gordon",
+                    "line": "Not exactly.",
+                    "tone": "Dry, stepping aside — Gordon answering Joker's question as he exits."
+                },
+                {
+                    "timestamp": "00:01:26",
+                    "speaker": "Joker",
+                    "line": "Never start with the head. The victim gets all fuzzy. He can't feel the neck. See?",
+                    "tone": "Cold, instructional — demonstrating the technique as he explains it"
+                },
+                {
+                    "timestamp": "00:01:35",
+                    "speaker": "Batman",
+                    "line": "You wanted me. Here I am.",
+                    "tone": "Calm, welcoming — as if Batman has done him a favour"
+                },
+                {
+                    "timestamp": "00:01:38",
+                    "speaker": "Joker",
+                    "line": "I wanted to see what you'd do. And you didn't disappoint.",
+                    "tone": "Satisfied — evaluating Batman like a subject in an experiment"
+                }
+            ],
+            "visuals": "Gordon says 'Not exactly' and walks to the door and exits. Cut to exterior observation angle — Gordon is now standing with his officers outside the room, all of them watching in. Gordon and officers visible from this exterior angle until around 1:40. Batman has entered and is already pressing Joker's head down from behind. Joker smiles even under physical pressure.",
+            "camera": "Gordon exit — medium shot. Cut to exterior observation angle showing Gordon joining officers, all looking in. Cut back inside as Batman takes physical control.",
+            "sound": "Metal door closing. Batman's deep gravelled voice. Joker's voice remains soft and unhurried.",
+            "mood": "Physical energy shifts. But psychological control remains entirely with Joker."
+        },
+        {
+            "timestamp_start": "00:01:45",
+            "timestamp_end": "00:03:44",
+            "action_summary": "Core psychological confrontation. Joker delivers his full philosophy — he and Batman are mirror images, the city's morality is a bad joke, he is simply honest about it. Batman says 'Which is?' with extreme aggression and direct eye contact, mouth opening wide. Batman inserts a sharp 'And?' to push Joker to keep talking. Gordon and officers visible in exterior observation angle — watching, powerless. Scene cuts back inside when Batman says 'I have one rule.'",
+            "dialogue": [
+                {
+                    "timestamp": "00:01:43",
+                    "speaker": "Joker",
+                    "line": "You let five people die. Then you let Dent take your place. Even to a guy like me that's cold.",
+                    "tone": "Quietly judgmental, genuinely goading"
+                },
+                {
+                    "timestamp": "00:01:53",
+                    "speaker": "Batman",
+                    "line": "Where's Dent?",
+                    "tone": "Tight, controlled anger"
+                },
+                {
+                    "timestamp": "00:01:54",
+                    "speaker": "Joker",
+                    "line": "Those mob fools want you gone so they can get back to the way things were. But I know the truth. There's no going back. You've changed things. Forever.",
+                    "tone": "Sincere — genuine respect wrapped in menace"
+                },
+                {
+                    "timestamp": "00:02:05",
+                    "speaker": "Batman",
+                    "line": "Then why do you want to kill me?",
+                    "tone": "Direct, confused beneath the anger"
+                },
+                {
+                    "timestamp": "00:02:07",
+                    "speaker": "Joker",
+                    "line": "I don't want to kill you. What would I do without you? Go back to ripping off mob dealers? No. No. No you. You complete me.",
+                    "tone": "Warm, almost tender — deeply unsettling because he genuinely means it"
+                },
+                {
+                    "timestamp": "00:02:22",
+                    "speaker": "Batman",
+                    "line": "You're garbage. You kill for money.",
+                    "tone": "Disgusted, aggressive"
+                },
+                {
+                    "timestamp": "00:02:24",
+                    "speaker": "Joker",
+                    "line": "Don't talk like one of them. You're not. Even if you'd like to be. To them you're just a freak. Like me.",
+                    "tone": "Almost kind — placing Batman and himself in the same category"
+                },
+                {
+                    "timestamp": "00:02:34",
+                    "speaker": "Joker",
+                    "line": "They need you right now. When they don't they'll cast you out. Like a leper.",
+                    "tone": "Prophetic, slow, certain"
+                },
+                {
+                    "timestamp": "00:02:43",
+                    "speaker": "Joker",
+                    "line": "See their morals their code — it's a bad joke. Dropped at the first sign of trouble. They're only as good as the world allows them to be. I'll show you. When the chips are down these civilized people they'll eat each other.",
+                    "tone": "Building intensity, genuine conviction — his core worldview"
+                },
+                {
+                    "timestamp": "00:03:06",
+                    "speaker": "Joker",
+                    "line": "See I'm not a monster. I'm just ahead of the curve.",
+                    "tone": "Quiet, final, almost sad"
+                },
+                {
+                    "timestamp": "00:03:13",
+                    "speaker": "Batman",
+                    "line": "Where's Dent?",
+                    "tone": "Shouting — losing composure"
+                },
+                {
+                    "timestamp": "00:03:14",
+                    "speaker": "Gordon",
+                    "line": "It's in control.",
+                    "tone": "From outside the room — Gordon with officers in observation area watching the situation escalate. View cuts to exterior angle showing Gordon and officers."
+                },
+                {
+                    "timestamp": "00:03:21",
+                    "speaker": "Batman",
+                    "line": "I have one rule.",
+                    "tone": "Through gritted teeth. Scene cuts back inside the room on this line."
+                },
+                {
+                    "timestamp": "00:03:23",
+                    "speaker": "Joker",
+                    "line": "Then that's the rule you'll have to break to know the truth.",
+                    "tone": "Breathless from being held but triumphant"
+                },
+                {
+                    "timestamp": "00:03:26",
+                    "speaker": "Batman",
+                    "line": "Which is?",
+                    "tone": "Screamed with full aggression — mouth opening wide, fierce and direct eye contact into Joker's face. Sheer rage."
+                },
+                {
+                    "timestamp": "00:03:27",
+                    "speaker": "Joker",
+                    "line": "The only sensible way to live in this world is without rules.",
+                    "tone": "Certain, almost gentle"
+                },
+                {
+                    "timestamp": "00:03:30",
+                    "speaker": "Joker",
+                    "line": "And tonight you're going to break your one rule.",
+                    "tone": "Certain. He knows he has already won."
+                },
+                {
+                    "timestamp": "00:03:33",
+                    "speaker": "Batman",
+                    "line": "I'm considering it.",
+                    "tone": "Barely controlled rage"
+                },
+                {
+                    "timestamp": "00:03:34",
+                    "speaker": "Joker",
+                    "line": "No there's only minutes left. So you're going to have to play my little game if you want to save one of them.",
+                    "tone": "Urgent — revealing the real stakes"
+                },
+                {
+                    "timestamp": "00:03:38",
+                    "speaker": "Batman",
+                    "line": "And?",
+                    "tone": "Sharp, cutting — a push for Joker to keep talking. The tone of: finish what you are saying."
+                },
+                {
+                    "timestamp": "00:03:41",
+                    "speaker": "Joker",
+                    "line": "You know for a while there I thought you really were a Dent. The way you threw yourself after her.",
+                    "tone": "Taunting, personal — referencing Rachel Dawes deliberately"
+                }
+            ],
+            "visuals": "Batman and Joker inches apart. Joker leans forward into Batman's space. Joker's face paint in extreme close up throughout. Batman's jaw tight below the cowl. Camera cuts rapidly between their faces. Joker tilts his head when making key points. Brief cut to exterior observation angle showing Gordon and officers watching, powerless. Cut back inside when Batman says 'I have one rule.'",
+            "camera": "Extreme close ups alternating between Joker's face and Batman's jaw and mouth. Brief cut to exterior observation angle for Gordon and officers. Pull back to two-shot when Joker leans into Batman's space. Low angle on Joker during his philosophy monologue.",
+            "sound": "No music. Complete silence except voices. Joker slow and deliberate. Batman increasingly strained. The silence between lines is as important as the dialogue.",
+            "mood": "Psychological inversion. Batman has all the physical power and none of the control. Joker is methodically dismantling Batman's sense of identity while appearing to admire him."
+        },
+        {
+            "timestamp_start": "00:03:44",
+            "timestamp_end": "00:04:20",
+            "action_summary": "Physical escalation peaks. After 'herself after her' Batman slams Joker face down on the table. Batman takes Gordon's chair and wedges it hard against the door — locking Gordon and officers out. Gordon frantically tries to push the door open from outside — the chair holds. Joker says 'Look at you go' while Batman is placing the chair. Batman returns and slams Joker into the glass side wall. Joker was just getting up from the table, stretching himself with a sigh — ready to absorb more. Batman screams 'Where are they?' after the glass slam. Multiple punches to Joker's face. Joker absorbs them all. After the final punch Joker woofs and laughs — wild, evil, genuinely joyous — before continuing.",
+            "dialogue": [
+                {
+                    "timestamp": "00:03:54",
+                    "speaker": "Joker",
+                    "line": "Look at you go.",
+                    "tone": "Amused, watching Batman place the chair against the door — said during that action"
+                },
+                {
+                    "timestamp": "00:03:57",
+                    "speaker": "Joker",
+                    "line": "Does Harvey know about you and his little boy?",
+                    "tone": "Deliberately provocative — said just as Batman returns and slams him into the glass wall"
+                },
+                {
+                    "timestamp": "00:04:03",
+                    "speaker": "Batman",
+                    "line": "Where are they?",
+                    "tone": "Screamed, raw, desperate — immediately after the glass slam"
+                },
+                {
+                    "timestamp": "00:04:04",
+                    "speaker": "Joker",
+                    "line": "Killing is making a choice.",
+                    "tone": "Strained from impact but composed — followed immediately by a punch to the face from Batman"
+                },
+                {
+                    "timestamp": "00:04:06",
+                    "speaker": "Batman",
+                    "line": "Where are they?",
+                    "tone": "Screamed again — right after punching Joker"
+                },
+                {
+                    "timestamp": "00:04:07",
+                    "speaker": "Joker",
+                    "line": "Rules between one life or the other. Your friend the District Attorney. Or his bushing right to be.",
+                    "tone": "Continuing through the beating — followed by another punch to the face"
+                },
+                {
+                    "timestamp": "00:04:14",
+                    "speaker": "Joker",
+                    "line": "[Woofs and laughs — wild, evil, joyous, unhinged laughter]",
+                    "tone": "Pure delight. Genuinely happy. Laughs loudly after the final punch before continuing to speak."
+                }
+            ],
+            "visuals": "After 'herself after her' — Batman grabs Joker and slams him face down hard on the metal table. Batman then crosses to Gordon's chair and wedges it firmly against the door handle. Gordon visible from outside frantically trying to push the door — it does not open. Joker says 'Look at you go' during this. Batman returns — Joker is getting up from the table, stretching himself with a slow sigh, physically preparing to receive more. Batman grabs him and slams him hard into the glass side wall. Joker crumples, then looks up. Batman screams. Joker speaks — gets punched in the face. Batman screams again. Joker continues — gets punched again. Joker then woofs, laughs wildly and joyously — full evil delighted laughter — before continuing to speak.",
+            "camera": "Fast cuts. Handheld energy during physical action. Wide shot showing the blocked door — Gordon's hands visible pushing from outside, chair visible from inside. Close up on Joker's face after each impact — smiling, laughing, unbothered. Close up on Batman's fist. Low angle looking up at Joker's grin from below while Batman looms above.",
+            "sound": "Physical impact sounds — body against table, body against glass. Batman screaming. Joker's wild loud joyous laughter after the final punch. Gordon's muffled attempts to push the door from outside. No music.",
+            "mood": "The most visceral moment. Batman has fully broken his code — he locked the door himself, he is punching a handcuffed prisoner in the face. Joker is laughing. Batman is losing on every level simultaneously."
+        },
+        {
+            "timestamp_start": "00:04:20",
+            "timestamp_end": "00:04:55",
+            "action_summary": "Joker gives Batman the addresses — deliberately swapped. Batman throws Joker down and rushes out. Gordon is still at the door waiting. Batman says Rachel while still walking fast. The Batpod is visible outside. Batman mounts it. Gordon rushes to police cars shouting they are getting Dent.",
+            "dialogue": [
+                {
+                    "timestamp": "00:04:22",
+                    "speaker": "Joker",
+                    "line": "You have nothing. Nothing to threaten me with. Nothing to do with all of your strength.",
+                    "tone": "Calm, final — stating fact. Said while Batman holds him up by the collar."
+                },
+                {
+                    "timestamp": "00:04:31",
+                    "speaker": "Joker",
+                    "line": "Don't worry. I'm going to tell you where they are. Both of them. And that's the point. You'll have to choose.",
+                    "tone": "Almost generous — the most terrifying moment because he is being genuinely cooperative"
+                },
+                {
+                    "timestamp": "00:04:38",
+                    "speaker": "Joker",
+                    "line": "He's at 250 52nd Street. And she's on Avenue X at Cicero.",
+                    "tone": "Clear, deliberate, unhurried. NOTE: addresses are deliberately swapped — Harvey is actually at Avenue X at Cicero, Rachel is at 250 52nd Street."
+                },
+                {
+                    "timestamp": "00:04:47",
+                    "speaker": "Gordon",
+                    "line": "Which one are you going after?",
+                    "tone": "Urgent — Gordon still at the door, asking as Batman exits"
+                },
+                {
+                    "timestamp": "00:04:48",
+                    "speaker": "Batman",
+                    "line": "Rachel.",
+                    "tone": "Immediate, still walking hurriedly — does not stop or look back."
+                },
+                {
+                    "timestamp": "00:04:50",
+                    "speaker": "Gordon",
+                    "line": "We're getting Dent.",
+                    "tone": "Rushing to police cars, shouting to batman as he goes ."
+                }
+            ],
+            "visuals": "Joker says 'You have nothing' while Batman holds him up by the collar. After 'with all your strength' Joker delivers the addresses calmly. Batman throws Joker down and rushes out immediately. Gordon is still waiting at the door — the chair has been cleared. Gordon asks the question. Batman is already walking away fast, says Rachel without stopping or turning. Exterior shot — the Batpod is visible parked outside the building. Batman mounts it immediately. Gordon is seen running toward the police cars, shouting to his officers.",
+            "camera": "Close up on Joker's face as he delivers the addresses — the smile is gone, replaced with calm satisfaction. Cut to Batman throwing Joker down. Cut to exterior — Batman walking fast, Batpod clearly visible. Gordon running to police cars.",
+            "sound": "Batman's fast footsteps. Police radio chatter outside. Batpod engine starting. Gordon shouting to officers. Flashing police car lights reflecting off the ground.",
+            "mood": "Joker's complete and total victory. He gave Batman exactly what Batman asked for and used it to destroy everything. The addresses are swapped. Rachel will die. Harvey will survive disfigured and broken. Everything that follows in the film flows directly from this room."
+        }
+    ],
+    "themes": [
+        "Chaos vs Order",
+        "Moral limits",
+        "Control vs illusion of control",
+        "Psychological manipulation"
+    ],
+    "core_dynamics": {
+        "power_shift": "Gordon → Batman → Joker",
+        "control_type": "Physical control (Batman) vs Psychological control (Joker)",
+        "outcome": "Joker successfully manipulates Batman into making the wrong choice — going to Rachel's location while the addresses are swapped, sealing her fate"
+    },
+    "scene_conflict": {
+        "type": "Psychological game",
+        "method": "Moral dilemma — Harvey Dent or Rachel Dawes, Batman can only save one",
+        "goal": "Force Batman to break his one rule and prove that anyone can be broken under the right circumstances"
+    }
+}
